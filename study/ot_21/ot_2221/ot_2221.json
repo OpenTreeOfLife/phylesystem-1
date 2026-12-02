@@ -1,85 +1,85 @@
 {
 "nexml": {
-"@about": "#study", 
-"@generator": "Open Tree API", 
-"@id": "study", 
-"@nexml2json": "1.2.1", 
-"@nexmljson": "http://purl.org/opentree/nexson", 
-"@version": "0.9", 
+"@about": "#study",
+"@generator": "Open Tree API",
+"@id": "study",
+"@nexml2json": "1.2.1",
+"@nexmljson": "http://purl.org/opentree/nexson",
+"@version": "0.9",
 "@xmlns": {
-"$": "http://www.nexml.org/2009", 
-"nex": "http://www.nexml.org/2009", 
-"ot": "http://purl.org/opentree-terms#", 
-"xhtml": "http://www.w3.org/1999/xhtml/vocab#", 
-"xsd": "http://www.w3.org/2001/XMLSchema#", 
+"$": "http://www.nexml.org/2009",
+"nex": "http://www.nexml.org/2009",
+"ot": "http://purl.org/opentree-terms#",
+"xhtml": "http://www.w3.org/1999/xhtml/vocab#",
+"xsd": "http://www.w3.org/2001/XMLSchema#",
 "xsi": "http://www.w3.org/2001/XMLSchema-instance"
-}, 
+},
 "^ot:agents": {
 "agent": [
 {
-"@description": "Open Tree NexSON validation", 
-"@id": "peyotl-validator", 
-"@name": "api.opentreeoflife.org/validate", 
-"@url": "https://github.com/OpenTreeOfLife/peyotl", 
-"@version": "0.0.4a", 
+"@description": "Open Tree NexSON validation",
+"@id": "peyotl-validator",
+"@name": "api.opentreeoflife.org/validate",
+"@url": "https://github.com/OpenTreeOfLife/peyotl",
+"@version": "0.0.4a",
 "invocation": {
-"commandLine": [], 
+"commandLine": [],
 "otherProperty": [
 {
-"name": "pythonVersion", 
+"name": "pythonVersion",
 "value": "2.7.16"
-}, 
+},
 {
-"name": "pythonImplementation", 
+"name": "pythonImplementation",
 "value": "CPython"
 }
 ]
 }
-}, 
+},
 {
-"@description": "Web-based interface for submitting, editing, and reviewing studies in the Open Tree of Life project.", 
-"@id": "opentree-curation-webapp", 
-"@name": "OpenTree curation webapp", 
-"@url": "https://github.com/OpenTreeOfLife/opentree", 
+"@description": "Web-based interface for submitting, editing, and reviewing studies in the Open Tree of Life project.",
+"@id": "opentree-curation-webapp",
+"@name": "OpenTree curation webapp",
+"@url": "https://github.com/OpenTreeOfLife/opentree",
 "@version": "0.0.0"
 }
 ]
-}, 
+},
 "^ot:annotationEvents": {
 "annotation": [
 {
-"@dateCreated": "2023-02-08T02:38:03.838Z", 
-"@description": "Aids for mapping study OTUs to OTT taxa", 
-"@id": "otu-mapping-hints", 
-"@passedChecks": true, 
-"@preserve": true, 
-"@wasAssociatedWithAgentId": "opentree-curation-webapp", 
+"@dateCreated": "2023-02-08T02:38:03.838Z",
+"@description": "Aids for mapping study OTUs to OTT taxa",
+"@id": "otu-mapping-hints",
+"@passedChecks": true,
+"@preserve": true,
+"@wasAssociatedWithAgentId": "opentree-curation-webapp",
 "message": [
 {
-"@code": "OTU_MAPPING_HINTS", 
-"@humanMessageType": "NONE", 
-"@severity": "INFO", 
+"@code": "OTU_MAPPING_HINTS",
+"@humanMessageType": "NONE",
+"@severity": "INFO",
 "data": {
-"autoAcceptExactMatches": false, 
+"autoAcceptExactMatches": false,
 "searchContext": {
 "$": "Birds"
-}, 
+},
 "substitutions": {
 "substitution": [
 {
-"@active": false, 
-"@valid": true, 
+"@active": false,
+"@valid": true,
 "new": {
 "$": ""
-}, 
+},
 "old": {
 "$": ""
 }
 }
 ]
-}, 
+},
 "useFuzzyMatching": false
-}, 
+},
 "refersTo": {
 "@top": {
 "$": "meta"
@@ -87,24 +87,24 @@
 }
 }
 ]
-}, 
+},
 {
-"@dateCreated": "2023-02-08T02:38:03.838Z", 
-"@description": "Describes external namesets merged into this study", 
-"@id": "merged-namesets-metadata", 
-"@passedChecks": true, 
-"@preserve": true, 
-"@wasAssociatedWithAgentId": "opentree-curation-webapp", 
+"@dateCreated": "2023-02-08T02:38:03.838Z",
+"@description": "Describes external namesets merged into this study",
+"@id": "merged-namesets-metadata",
+"@passedChecks": true,
+"@preserve": true,
+"@wasAssociatedWithAgentId": "opentree-curation-webapp",
 "message": [
 {
-"@code": "MERGED_NAMESET_INFO", 
-"@humanMessageType": "NONE", 
-"@severity": "INFO", 
+"@code": "MERGED_NAMESET_INFO",
+"@humanMessageType": "NONE",
+"@severity": "INFO",
 "data": {
 "namesets": {
 "nameset": []
 }
-}, 
+},
 "refersTo": {
 "@top": {
 "$": "meta"
@@ -112,40 +112,54 @@
 }
 }
 ]
-}, 
+},
 {
-"@dateCreated": "2023-02-08T02:38:03.838Z", 
-"@description": "Describes supporting data files for this study", 
-"@id": "supporting-files-metadata", 
-"@passedChecks": true, 
-"@preserve": true, 
-"@wasAssociatedWithAgentId": "opentree-curation-webapp", 
+"@dateCreated": "2023-02-08T02:38:03.838Z",
+"@description": "Describes supporting data files for this study",
+"@id": "supporting-files-metadata",
+"@passedChecks": true,
+"@preserve": true,
+"@wasAssociatedWithAgentId": "opentree-curation-webapp",
 "message": [
 {
-"@code": "SUPPORTING_FILE_INFO", 
-"@humanMessageType": "NONE", 
-"@severity": "INFO", 
+"@code": "SUPPORTING_FILE_INFO",
+"@humanMessageType": "NONE",
+"@severity": "INFO",
 "data": {
-"@movedToPermanentArchive": false, 
+"@movedToPermanentArchive": false,
 "files": {
 "file": [
 {
-"@filename": "PASTED.nex", 
-"@size": 6985, 
-"@type": "nexus", 
-"@url": "/curator/download/supporting_files.doc.9107755392654494.5041535445442e6e6578.nex", 
+"@filename": "PASTED.nex",
+"@size": 6985,
+"@type": "nexus",
+"@url": "/curator/download/supporting_files.doc.9107755392654494.5041535445442e6e6578.nex",
 "description": {
 "$": "Source data for tree(s) 'tree1'"
-}, 
+},
 "sourceForTree": [
 {
 "$": "tree1"
 }
 ]
+},
+{
+"@filename": "Hruska Figure S8.nwk",
+"@size": 1309,
+"@type": "newick",
+"@url": "/curator/download/supporting_files.doc.92ffc996169be06b.487275736b61204669677572652053382e6e776b.nwk",
+"description": {
+"$": "Source data for tree(s) 'tree2'"
+},
+"sourceForTree": [
+{
+"$": "tree2"
 }
 ]
 }
-}, 
+]
+}
+},
 "refersTo": {
 "@top": {
 "$": "meta"
@@ -155,1082 +169,1961 @@
 ]
 }
 ]
-}, 
-"^ot:candidateTreeForSynthesis": [], 
-"^ot:comment": "", 
+},
+"^ot:candidateTreeForSynthesis": [],
+"^ot:comment": "",
 "^ot:curatorName": [
-"eliotmiller", 
-"Emily Jane McTavish", 
-"jwaterford"
-], 
+"eliotmiller",
+"Emily Jane McTavish",
+"jwaterford",
+"Nicholas Sly"
+],
 "^ot:dataDeposit": {
 "@href": ""
-}, 
-"^ot:focalClade": 609781, 
-"^ot:focalCladeOTTTaxonName": "Ardeidae", 
+},
+"^ot:focalClade": 609781,
+"^ot:focalCladeOTTTaxonName": "Ardeidae",
 "^ot:otusElementOrder": [
 "otus1"
-], 
-"^ot:studyId": "ot_2221", 
+],
+"^ot:studyId": "ot_2221",
 "^ot:studyPublication": {
 "@href": "http://dx.doi.org/10.1093/ornithology/ukad005"
-}, 
-"^ot:studyPublicationReference": "Hruska, J. P., Holmes, J., Oliveros, C., Shakya, S., Lavretsky, P., McCracken, K. G., Sheldon, F. H., & Moyle, R. G. (2023). Ultraconserved elements resolve the phylogeny and corroborate patterns of molecular rate variation in herons (Aves: Ardeidae). Ornithology. https://doi.org/10.1093/ornithology/ukad005\n", 
-"^ot:studyYear": 2023, 
-"^ot:tag": [], 
+},
+"^ot:studyPublicationReference": "Hruska, J. P., Holmes, J., Oliveros, C., Shakya, S., Lavretsky, P., McCracken, K. G., Sheldon, F. H., & Moyle, R. G. (2023). Ultraconserved elements resolve the phylogeny and corroborate patterns of molecular rate variation in herons (Aves: Ardeidae). Ornithology. https://doi.org/10.1093/ornithology/ukad005\n",
+"^ot:studyYear": 2023,
+"^ot:tag": [],
 "^ot:treesElementOrder": [
 "trees1"
-], 
+],
+"highestMintedElementIDs": {
+"agent": 0,
+"annotation": 0,
+"edge": 210,
+"message": 0,
+"node": 212,
+"otu": 107,
+"otus": 2,
+"tree": 2,
+"trees": 2
+},
 "otusById": {
 "otus1": {
 "otuById": {
 "otu1": {
-"^ot:originalLabel": "Ardea alba", 
-"^ot:ottId": 625779, 
+"^ot:originalLabel": "Ardea alba",
+"^ot:ottId": 625779,
 "^ot:ottTaxonName": "Ardea alba"
-}, 
+},
 "otu10": {
-"^ot:originalLabel": "Ardeola idae", 
-"^ot:ottId": 1031968, 
+"^ot:originalLabel": "Ardeola idae",
+"^ot:ottId": 1031968,
 "^ot:ottTaxonName": "Ardeola idae"
-}, 
+},
+"otu102": {
+"^ot:originalLabel": "Ardea ibis"
+},
+"otu103": {
+"^ot:originalLabel": "Ardea cinerea"
+},
+"otu104": {
+"^ot:originalLabel": "Ardea herodius"
+},
 "otu11": {
-"^ot:originalLabel": "Ardeola ralloides", 
-"^ot:ottId": 947047, 
+"^ot:originalLabel": "Ardeola ralloides",
+"^ot:ottId": 947047,
 "^ot:ottTaxonName": "Ardeola ralloides"
-}, 
+},
 "otu12": {
-"^ot:originalLabel": "Ardeola rufiventris", 
-"^ot:ottId": 1031963, 
+"^ot:originalLabel": "Ardeola rufiventris",
+"^ot:ottId": 1031963,
 "^ot:ottTaxonName": "Ardeola rufiventris"
-}, 
+},
 "otu13": {
-"^ot:originalLabel": "Ardeola speciosa", 
-"^ot:ottId": 3596770, 
+"^ot:originalLabel": "Ardeola speciosa",
+"^ot:ottId": 3596770,
 "^ot:ottTaxonName": "Ardeola speciosa"
-}, 
+},
 "otu14": {
-"^ot:originalLabel": "Botaurus lentiginosus", 
-"^ot:ottId": 729491, 
+"^ot:originalLabel": "Botaurus lentiginosus",
+"^ot:ottId": 729491,
 "^ot:ottTaxonName": "Botaurus lentiginosus"
-}, 
+},
 "otu15": {
-"^ot:originalLabel": "Bubulcus ibis B19756", 
-"^ot:ottId": 729476, 
+"^ot:originalLabel": "Bubulcus ibis B19756",
+"^ot:ottId": 729476,
 "^ot:ottTaxonName": "Bubulcus ibis"
-}, 
+},
 "otu16": {
-"^ot:originalLabel": "Butorides striata", 
-"^ot:ottId": 618202, 
+"^ot:originalLabel": "Butorides striata",
+"^ot:ottId": 618202,
 "^ot:ottTaxonName": "Butorides striata"
-}, 
+},
 "otu17": {
-"^ot:originalLabel": "Butorides sundevalli", 
-"^ot:ottId": 618202, 
+"^ot:originalLabel": "Butorides sundevalli",
+"^ot:ottId": 618202,
 "^ot:ottTaxonName": "Butorides striata"
-}, 
+},
 "otu18": {
-"^ot:originalLabel": "Butorides virescens", 
-"^ot:ottId": 154822, 
+"^ot:originalLabel": "Butorides virescens",
+"^ot:ottId": 154822,
 "^ot:ottTaxonName": "Butorides virescens"
-}, 
+},
 "otu19": {
-"^ot:originalLabel": "Cochlearius cochlearius", 
-"^ot:ottId": 154815, 
+"^ot:originalLabel": "Cochlearius cochlearius",
+"^ot:ottId": 154815,
 "^ot:ottTaxonName": "Cochlearius cochlearius"
-}, 
+},
 "otu2": {
-"^ot:originalLabel": "Ardea goliath", 
-"^ot:ottId": 3596743, 
+"^ot:originalLabel": "Ardea goliath",
+"^ot:ottId": 3596743,
 "^ot:ottTaxonName": "Ardea goliath"
-}, 
+},
 "otu20": {
-"^ot:originalLabel": "Dupetor flavicollis", 
-"^ot:ottId": 928976, 
+"^ot:originalLabel": "Dupetor flavicollis",
+"^ot:ottId": 928976,
 "^ot:ottTaxonName": "Dupetor flavicollis"
-}, 
+},
 "otu21": {
-"^ot:originalLabel": "Egretta caerulea", 
-"^ot:ottId": 892214, 
+"^ot:originalLabel": "Egretta caerulea",
+"^ot:ottId": 892214,
 "^ot:ottTaxonName": "Egretta caerulea"
-}, 
+},
 "otu22": {
-"^ot:originalLabel": "Egretta eulophotes", 
-"^ot:ottId": 981451, 
+"^ot:originalLabel": "Egretta eulophotes",
+"^ot:ottId": 981451,
 "^ot:ottTaxonName": "Egretta eulophotes"
-}, 
+},
 "otu23": {
-"^ot:originalLabel": "Egretta garzetta", 
-"^ot:ottId": 273425, 
+"^ot:originalLabel": "Egretta garzetta",
+"^ot:ottId": 273425,
 "^ot:ottTaxonName": "Egretta garzetta"
-}, 
+},
 "otu24": {
-"^ot:originalLabel": "Egretta gularis", 
-"^ot:ottId": 3596775, 
+"^ot:originalLabel": "Egretta gularis",
+"^ot:ottId": 3596775,
 "^ot:ottTaxonName": "Egretta gularis"
-}, 
+},
 "otu25": {
-"^ot:originalLabel": "Egretta rufescens", 
-"^ot:ottId": 744560, 
+"^ot:originalLabel": "Egretta rufescens",
+"^ot:ottId": 744560,
 "^ot:ottTaxonName": "Egretta rufescens"
-}, 
+},
 "otu26": {
-"^ot:originalLabel": "Egretta sacra", 
-"^ot:ottId": 55044, 
+"^ot:originalLabel": "Egretta sacra",
+"^ot:ottId": 55044,
 "^ot:ottTaxonName": "Egretta sacra"
-}, 
+},
 "otu27": {
-"^ot:originalLabel": "Egretta thula", 
-"^ot:ottId": 126087, 
+"^ot:originalLabel": "Egretta thula",
+"^ot:ottId": 126087,
 "^ot:ottTaxonName": "Egretta thula"
-}, 
+},
 "otu28": {
-"^ot:originalLabel": "Egretta tricolor", 
-"^ot:ottId": 881921, 
+"^ot:originalLabel": "Egretta tricolor",
+"^ot:ottId": 881921,
 "^ot:ottTaxonName": "Egretta tricolor"
-}, 
+},
 "otu29": {
-"^ot:originalLabel": "Gorsachius goisagi", 
-"^ot:ottId": 3596773, 
+"^ot:originalLabel": "Gorsachius goisagi",
+"^ot:ottId": 3596773,
 "^ot:ottTaxonName": "Gorsachius goisagi"
-}, 
+},
 "otu3": {
-"^ot:originalLabel": "Ardea humbloti", 
-"^ot:ottId": 3596746, 
+"^ot:originalLabel": "Ardea humbloti",
+"^ot:ottId": 3596746,
 "^ot:ottTaxonName": "Ardea humbloti"
-}, 
+},
 "otu30": {
-"^ot:originalLabel": "Gorsachius leuconotus", 
-"^ot:ottId": 3596772, 
+"^ot:originalLabel": "Gorsachius leuconotus",
+"^ot:ottId": 3596772,
 "^ot:ottTaxonName": "Gorsachius leuconotus"
-}, 
+},
 "otu31": {
-"^ot:originalLabel": "Gorsachius magnificus", 
-"^ot:ottId": 628056, 
+"^ot:originalLabel": "Gorsachius magnificus",
+"^ot:ottId": 628056,
 "^ot:ottTaxonName": "Gorsachius magnificus"
-}, 
+},
 "otu32": {
-"^ot:originalLabel": "Gorsachius melanolophus", 
-"^ot:ottId": 3596771, 
+"^ot:originalLabel": "Gorsachius melanolophus",
+"^ot:ottId": 3596771,
 "^ot:ottTaxonName": "Gorsachius melanolophus"
-}, 
+},
 "otu33": {
-"^ot:originalLabel": "Ixobrychus cinnamomeus", 
-"^ot:ottId": 105533, 
+"^ot:originalLabel": "Ixobrychus cinnamomeus",
+"^ot:ottId": 105533,
 "^ot:ottTaxonName": "Ixobrychus cinnamomeus"
-}, 
+},
 "otu34": {
-"^ot:originalLabel": "Ixobrychus exilis", 
-"^ot:ottId": 213188, 
+"^ot:originalLabel": "Ixobrychus exilis",
+"^ot:ottId": 213188,
 "^ot:ottTaxonName": "Ixobrychus exilis"
-}, 
+},
 "otu35": {
-"^ot:originalLabel": "Ixobrychus involucris", 
-"^ot:ottId": 317734, 
+"^ot:originalLabel": "Ixobrychus involucris",
+"^ot:ottId": 317734,
 "^ot:ottTaxonName": "Ixobrychus involucris"
-}, 
+},
 "otu36": {
-"^ot:originalLabel": "Ixobrychus minutus", 
-"^ot:ottId": 145222, 
+"^ot:originalLabel": "Ixobrychus minutus",
+"^ot:ottId": 145222,
 "^ot:ottTaxonName": "Ixobrychus minutus"
-}, 
+},
 "otu37": {
-"^ot:originalLabel": "Ixobrychus sturmii", 
-"^ot:ottId": 153253, 
+"^ot:originalLabel": "Ixobrychus sturmii",
+"^ot:ottId": 153253,
 "^ot:ottTaxonName": "Ixobrychus sturmii"
-}, 
+},
 "otu38": {
-"^ot:originalLabel": "Nyctanassa violacea", 
-"^ot:ottId": 244700, 
+"^ot:originalLabel": "Nyctanassa violacea",
+"^ot:ottId": 244700,
 "^ot:ottTaxonName": "Nyctanassa violacea"
-}, 
+},
 "otu39": {
-"^ot:originalLabel": "Nycticorax caledonicus", 
-"^ot:ottId": 868633, 
+"^ot:originalLabel": "Nycticorax caledonicus",
+"^ot:ottId": 868633,
 "^ot:ottTaxonName": "Nycticorax caledonicus"
-}, 
+},
 "otu4": {
-"^ot:originalLabel": "Ardea insignis", 
-"^ot:ottId": 3596742, 
+"^ot:originalLabel": "Ardea insignis",
+"^ot:ottId": 3596742,
 "^ot:ottTaxonName": "Ardea insignis"
-}, 
+},
 "otu40": {
-"^ot:originalLabel": "Pelecanus occidentalis", 
-"^ot:ottId": 329999, 
+"^ot:originalLabel": "Pelecanus occidentalis",
+"^ot:ottId": 329999,
 "^ot:ottTaxonName": "Pelecanus occidentalis"
-}, 
+},
 "otu41": {
-"^ot:originalLabel": "Pilherodius pileatus", 
-"^ot:ottId": 828356, 
+"^ot:originalLabel": "Pilherodius pileatus",
+"^ot:ottId": 828356,
 "^ot:ottTaxonName": "Pilherodius pileatus"
-}, 
+},
 "otu42": {
-"^ot:originalLabel": "Plegadis falcinellus", 
-"^ot:ottId": 848593, 
+"^ot:originalLabel": "Plegadis falcinellus",
+"^ot:ottId": 848593,
 "^ot:ottTaxonName": "Plegadis falcinellus"
-}, 
+},
 "otu43": {
-"^ot:originalLabel": "Syrigma sibilatrix", 
-"^ot:ottId": 892218, 
+"^ot:originalLabel": "Syrigma sibilatrix",
+"^ot:ottId": 892218,
 "^ot:ottTaxonName": "Syrigma sibilatrix"
-}, 
+},
 "otu44": {
-"^ot:originalLabel": "Tigriornis leucolopha", 
-"^ot:ottId": 3596788, 
+"^ot:originalLabel": "Tigriornis leucolopha",
+"^ot:ottId": 3596788,
 "^ot:ottTaxonName": "Tigriornis leucolopha"
-}, 
+},
 "otu45": {
-"^ot:originalLabel": "Tigrisoma fasciatum", 
-"^ot:ottId": 784693, 
+"^ot:originalLabel": "Tigrisoma fasciatum",
+"^ot:ottId": 784693,
 "^ot:ottTaxonName": "Tigrisoma fasciatum"
-}, 
+},
 "otu46": {
-"^ot:originalLabel": "Tigrisoma lineatum", 
-"^ot:ottId": 740211, 
+"^ot:originalLabel": "Tigrisoma lineatum",
+"^ot:ottId": 740211,
 "^ot:ottTaxonName": "Tigrisoma lineatum"
-}, 
+},
 "otu47": {
-"^ot:originalLabel": "Tigrisoma mexicanum", 
-"^ot:ottId": 3596764, 
+"^ot:originalLabel": "Tigrisoma mexicanum",
+"^ot:ottId": 3596764,
 "^ot:ottTaxonName": "Tigrisoma mexicanum"
-}, 
+},
 "otu48": {
-"^ot:originalLabel": "Zebrilus undulatus", 
-"^ot:ottId": 307214, 
+"^ot:originalLabel": "Zebrilus undulatus",
+"^ot:ottId": 307214,
 "^ot:ottTaxonName": "Zebrilus undulatus"
-}, 
+},
 "otu49": {
-"^ot:originalLabel": "Zonerodius heliosylus", 
-"^ot:ottId": 3596785, 
+"^ot:originalLabel": "Zonerodius heliosylus",
+"^ot:ottId": 3596785,
 "^ot:ottTaxonName": "Zonerodius heliosylus"
-}, 
+},
 "otu5": {
-"^ot:originalLabel": "Ardea intermedia", 
-"^ot:ottId": 105529, 
+"^ot:originalLabel": "Ardea intermedia",
+"^ot:ottId": 105529,
 "^ot:ottTaxonName": "Ardea intermedia"
-}, 
+},
+"otu51": {
+"^ot:originalLabel": "Balaeniceps rex"
+},
 "otu6": {
-"^ot:originalLabel": "Ardea melanocephala", 
-"^ot:ottId": 3596741, 
+"^ot:originalLabel": "Ardea melanocephala",
+"^ot:ottId": 3596741,
 "^ot:ottTaxonName": "Ardea melanocephala"
-}, 
+},
+"otu60": {
+"^ot:originalLabel": "Agamia agami"
+},
+"otu61": {
+"^ot:originalLabel": "Ixobrychus flavicollis"
+},
+"otu63": {
+"^ot:originalLabel": "Ixobrychus eurhythmus"
+},
+"otu65": {
+"^ot:originalLabel": "Ixobrychus dubius"
+},
+"otu66": {
+"^ot:originalLabel": "Ixobrychus sinensis"
+},
+"otu69": {
+"^ot:originalLabel": "Botaurus poicilioptilus"
+},
 "otu7": {
-"^ot:originalLabel": "Ardea pacifica", 
-"^ot:ottId": 868640, 
+"^ot:originalLabel": "Ardea pacifica",
+"^ot:ottId": 868640,
 "^ot:ottTaxonName": "Ardea pacifica"
-}, 
+},
+"otu74": {
+"^ot:originalLabel": "Goraschius goisagi"
+},
 "otu8": {
-"^ot:originalLabel": "Ardea purpurea", 
-"^ot:ottId": 273431, 
+"^ot:originalLabel": "Ardea purpurea",
+"^ot:ottId": 273431,
 "^ot:ottTaxonName": "Ardea purpurea"
-}, 
+},
+"otu82": {
+"^ot:originalLabel": "Egretta ardesiaca"
+},
+"otu84": {
+"^ot:originalLabel": "Egretta vinaceigula"
+},
+"otu89": {
+"^ot:originalLabel": "Nycticorax nycticorax"
+},
 "otu9": {
-"^ot:originalLabel": "Ardeola bacchus", 
-"^ot:ottId": 273439, 
+"^ot:originalLabel": "Ardeola bacchus",
+"^ot:ottId": 273439,
 "^ot:ottTaxonName": "Ardeola bacchus"
 }
 }
 }
-}, 
+},
 "treesById": {
 "trees1": {
-"@otus": "otus1", 
+"@otus": "otus1",
 "^ot:treeElementOrder": [
-"tree1"
-], 
+"tree1",
+"tree2"
+],
 "treeById": {
 "tree1": {
-"@label": "NADH6 - NADH2 - Cyt_b and 10 other alignments RAxML Tree (Fig 3A)", 
-"@xsi:type": "nex:FloatTree", 
-"^ot:branchLengthDescription": "", 
-"^ot:branchLengthMode": "ot:undefined", 
-"^ot:branchLengthTimeUnit": "", 
-"^ot:curatedType": "Maximum likelihood ", 
-"^ot:inGroupClade": "node5", 
-"^ot:nodeLabelMode": "", 
-"^ot:nodeLabelTimeUnit": "", 
-"^ot:outGroupEdge": "", 
-"^ot:reasonsToExcludeFromSynthesis": [], 
-"^ot:rootNodeId": "node1", 
-"^ot:specifiedRoot": "node1", 
-"^ot:tag": [], 
-"^ot:unrootedTree": false, 
+"@label": "NADH6 - NADH2 - Cyt_b and 10 other alignments RAxML Tree (Fig 3A)",
+"@xsi:type": "nex:FloatTree",
+"^ot:branchLengthDescription": "",
+"^ot:branchLengthMode": "ot:undefined",
+"^ot:branchLengthTimeUnit": "",
+"^ot:curatedType": "Maximum likelihood ",
+"^ot:inGroupClade": "node5",
+"^ot:nodeLabelMode": "",
+"^ot:nodeLabelTimeUnit": "",
+"^ot:outGroupEdge": "",
+"^ot:reasonsToExcludeFromSynthesis": [],
+"^ot:rootNodeId": "node1",
+"^ot:specifiedRoot": "node1",
+"^ot:tag": [],
+"^ot:unrootedTree": false,
 "edgeBySourceId": {
 "node1": {
 "edge1": {
-"@length": 0.06584, 
-"@source": "node1", 
+"@length": 0.06584,
+"@source": "node1",
 "@target": "node2"
-}, 
+},
 "edge4": {
-"@length": 0.06584, 
-"@source": "node1", 
+"@length": 0.06584,
+"@source": "node1",
 "@target": "node5"
 }
-}, 
+},
 "node10": {
 "edge10": {
-"@length": 0.015561, 
-"@source": "node10", 
+"@length": 0.015561,
+"@source": "node10",
 "@target": "node11"
-}, 
+},
 "edge11": {
-"@length": 0.012992, 
-"@source": "node10", 
+"@length": 0.012992,
+"@source": "node10",
 "@target": "node12"
 }
-}, 
+},
 "node13": {
 "edge13": {
-"@length": 0.137267, 
-"@source": "node13", 
+"@length": 0.137267,
+"@source": "node13",
 "@target": "node14"
-}, 
+},
 "edge14": {
-"@length": 0.03298, 
-"@source": "node13", 
+"@length": 0.03298,
+"@source": "node13",
 "@target": "node15"
 }
-}, 
+},
 "node15": {
 "edge15": {
-"@length": 0.012175, 
-"@source": "node15", 
+"@length": 0.012175,
+"@source": "node15",
 "@target": "node16"
-}, 
+},
 "edge30": {
-"@length": 0.014864, 
-"@source": "node15", 
+"@length": 0.014864,
+"@source": "node15",
 "@target": "node31"
 }
-}, 
+},
 "node16": {
 "edge16": {
-"@length": 0.127503, 
-"@source": "node16", 
+"@length": 0.127503,
+"@source": "node16",
 "@target": "node17"
-}, 
+},
 "edge17": {
-"@length": 0.035843, 
-"@source": "node16", 
+"@length": 0.035843,
+"@source": "node16",
 "@target": "node18"
 }
-}, 
+},
 "node18": {
 "edge18": {
-"@length": 0.007367, 
-"@source": "node18", 
+"@length": 0.007367,
+"@source": "node18",
 "@target": "node19"
-}, 
+},
 "edge23": {
-"@length": 0.006798, 
-"@source": "node18", 
+"@length": 0.006798,
+"@source": "node18",
 "@target": "node24"
 }
-}, 
+},
 "node19": {
 "edge19": {
-"@length": 0.136412, 
-"@source": "node19", 
+"@length": 0.136412,
+"@source": "node19",
 "@target": "node20"
-}, 
+},
 "edge20": {
-"@length": 0.010349, 
-"@source": "node19", 
+"@length": 0.010349,
+"@source": "node19",
 "@target": "node21"
 }
-}, 
+},
 "node2": {
 "edge2": {
-"@length": 0.187254, 
-"@source": "node2", 
+"@length": 0.187254,
+"@source": "node2",
 "@target": "node3"
-}, 
+},
 "edge3": {
-"@length": 0.19762, 
-"@source": "node2", 
+"@length": 0.19762,
+"@source": "node2",
 "@target": "node4"
 }
-}, 
+},
 "node21": {
 "edge21": {
-"@length": 0.087122, 
-"@source": "node21", 
+"@length": 0.087122,
+"@source": "node21",
 "@target": "node22"
-}, 
+},
 "edge22": {
-"@length": 0.094218, 
-"@source": "node21", 
+"@length": 0.094218,
+"@source": "node21",
 "@target": "node23"
 }
-}, 
+},
 "node24": {
 "edge24": {
-"@length": 0.015946, 
-"@source": "node24", 
+"@length": 0.015946,
+"@source": "node24",
 "@target": "node25"
-}, 
+},
 "edge27": {
-"@length": 0.025615, 
-"@source": "node24", 
+"@length": 0.025615,
+"@source": "node24",
 "@target": "node28"
 }
-}, 
+},
 "node25": {
 "edge25": {
-"@length": 0.07836, 
-"@source": "node25", 
+"@length": 0.07836,
+"@source": "node25",
 "@target": "node26"
-}, 
+},
 "edge26": {
-"@length": 0.076962, 
-"@source": "node25", 
+"@length": 0.076962,
+"@source": "node25",
 "@target": "node27"
 }
-}, 
+},
 "node28": {
 "edge28": {
-"@length": 0.050738, 
-"@source": "node28", 
+"@length": 0.050738,
+"@source": "node28",
 "@target": "node29"
-}, 
+},
 "edge29": {
-"@length": 0.09553, 
-"@source": "node28", 
+"@length": 0.09553,
+"@source": "node28",
 "@target": "node30"
 }
-}, 
+},
 "node31": {
 "edge31": {
-"@length": 0.001473, 
-"@source": "node31", 
+"@length": 0.001473,
+"@source": "node31",
 "@target": "node32"
-}, 
+},
 "edge58": {
-"@length": 0.004313, 
-"@source": "node31", 
+"@length": 0.004313,
+"@source": "node31",
 "@target": "node59"
 }
-}, 
+},
 "node32": {
 "edge32": {
-"@length": 0.013275, 
-"@source": "node32", 
+"@length": 0.013275,
+"@source": "node32",
 "@target": "node33"
-}, 
+},
 "edge55": {
-"@length": 0.017355, 
-"@source": "node32", 
+"@length": 0.017355,
+"@source": "node32",
 "@target": "node56"
 }
-}, 
+},
 "node33": {
 "edge33": {
-"@length": 0.014905, 
-"@source": "node33", 
+"@length": 0.014905,
+"@source": "node33",
 "@target": "node34"
-}, 
+},
 "edge52": {
-"@length": 0.042734, 
-"@source": "node33", 
+"@length": 0.042734,
+"@source": "node33",
 "@target": "node53"
 }
-}, 
+},
 "node34": {
 "edge34": {
-"@length": 0.009109, 
-"@source": "node34", 
+"@length": 0.009109,
+"@source": "node34",
 "@target": "node35"
-}, 
+},
 "edge37": {
-"@length": 0.043384, 
-"@source": "node34", 
+"@length": 0.043384,
+"@source": "node34",
 "@target": "node38"
 }
-}, 
+},
 "node35": {
 "edge35": {
-"@length": 0.076915, 
-"@source": "node35", 
+"@length": 0.076915,
+"@source": "node35",
 "@target": "node36"
-}, 
+},
 "edge36": {
-"@length": 0.088464, 
-"@source": "node35", 
+"@length": 0.088464,
+"@source": "node35",
 "@target": "node37"
 }
-}, 
+},
 "node38": {
 "edge38": {
-"@length": 0.029093, 
-"@source": "node38", 
+"@length": 0.029093,
+"@source": "node38",
 "@target": "node39"
-}, 
+},
 "edge47": {
-"@length": 0.00794, 
-"@source": "node38", 
+"@length": 0.00794,
+"@source": "node38",
 "@target": "node48"
 }
-}, 
+},
 "node39": {
 "edge39": {
-"@length": 0.013653, 
-"@source": "node39", 
+"@length": 0.013653,
+"@source": "node39",
 "@target": "node40"
-}, 
+},
 "edge42": {
-"@length": 0.007245, 
-"@source": "node39", 
+"@length": 0.007245,
+"@source": "node39",
 "@target": "node43"
 }
-}, 
+},
 "node40": {
 "edge40": {
-"@length": 0.010257, 
-"@source": "node40", 
+"@length": 0.010257,
+"@source": "node40",
 "@target": "node41"
-}, 
+},
 "edge41": {
-"@length": 0.015743, 
-"@source": "node40", 
+"@length": 0.015743,
+"@source": "node40",
 "@target": "node42"
 }
-}, 
+},
 "node43": {
 "edge43": {
-"@length": 0.029377, 
-"@source": "node43", 
+"@length": 0.029377,
+"@source": "node43",
 "@target": "node44"
-}, 
+},
 "edge44": {
-"@length": 0.007016, 
-"@source": "node43", 
+"@length": 0.007016,
+"@source": "node43",
 "@target": "node45"
 }
-}, 
+},
 "node45": {
 "edge45": {
-"@length": 0.000802, 
-"@source": "node45", 
+"@length": 0.000802,
+"@source": "node45",
 "@target": "node46"
-}, 
+},
 "edge46": {
-"@length": 0.001152, 
-"@source": "node45", 
+"@length": 0.001152,
+"@source": "node45",
 "@target": "node47"
 }
-}, 
+},
 "node48": {
 "edge48": {
-"@length": 0.061107, 
-"@source": "node48", 
+"@length": 0.061107,
+"@source": "node48",
 "@target": "node49"
-}, 
+},
 "edge49": {
-"@length": 0.017138, 
-"@source": "node48", 
+"@length": 0.017138,
+"@source": "node48",
 "@target": "node50"
 }
-}, 
+},
 "node5": {
 "edge12": {
-"@length": 0.008105, 
-"@source": "node5", 
+"@length": 0.008105,
+"@source": "node5",
 "@target": "node13"
-}, 
+},
 "edge5": {
-"@length": 0.016292, 
-"@source": "node5", 
+"@length": 0.016292,
+"@source": "node5",
 "@target": "node6"
 }
-}, 
+},
 "node50": {
 "edge50": {
-"@length": 0.021279, 
-"@source": "node50", 
+"@length": 0.021279,
+"@source": "node50",
 "@target": "node51"
-}, 
+},
 "edge51": {
-"@length": 0.024888, 
-"@source": "node50", 
+"@length": 0.024888,
+"@source": "node50",
 "@target": "node52"
 }
-}, 
+},
 "node53": {
 "edge53": {
-"@length": 0.098529, 
-"@source": "node53", 
+"@length": 0.098529,
+"@source": "node53",
 "@target": "node54"
-}, 
+},
 "edge54": {
-"@length": 0.077928, 
-"@source": "node53", 
+"@length": 0.077928,
+"@source": "node53",
 "@target": "node55"
 }
-}, 
+},
 "node56": {
 "edge56": {
-"@length": 0.118467, 
-"@source": "node56", 
+"@length": 0.118467,
+"@source": "node56",
 "@target": "node57"
-}, 
+},
 "edge57": {
-"@length": 0.118514, 
-"@source": "node56", 
+"@length": 0.118514,
+"@source": "node56",
 "@target": "node58"
 }
-}, 
+},
 "node59": {
 "edge59": {
-"@length": 0.093655, 
-"@source": "node59", 
+"@length": 0.093655,
+"@source": "node59",
 "@target": "node60"
-}, 
+},
 "edge62": {
-"@length": 0.005305, 
-"@source": "node59", 
+"@length": 0.005305,
+"@source": "node59",
 "@target": "node63"
 }
-}, 
+},
 "node6": {
 "edge6": {
-"@length": 0.16288, 
-"@source": "node6", 
+"@length": 0.16288,
+"@source": "node6",
 "@target": "node7"
-}, 
+},
 "edge7": {
-"@length": 0.094982, 
-"@source": "node6", 
+"@length": 0.094982,
+"@source": "node6",
 "@target": "node8"
 }
-}, 
+},
 "node60": {
 "edge60": {
-"@length": 0.018132, 
-"@source": "node60", 
+"@length": 0.018132,
+"@source": "node60",
 "@target": "node61"
-}, 
+},
 "edge61": {
-"@length": 0.024041, 
-"@source": "node60", 
+"@length": 0.024041,
+"@source": "node60",
 "@target": "node62"
 }
-}, 
+},
 "node63": {
 "edge63": {
-"@length": 0.009886, 
-"@source": "node63", 
+"@length": 0.009886,
+"@source": "node63",
 "@target": "node64"
-}, 
+},
 "edge80": {
-"@length": 0.0441, 
-"@source": "node63", 
+"@length": 0.0441,
+"@source": "node63",
 "@target": "node81"
 }
-}, 
+},
 "node64": {
 "edge64": {
-"@length": 0.083187, 
-"@source": "node64", 
+"@length": 0.083187,
+"@source": "node64",
 "@target": "node65"
-}, 
+},
 "edge69": {
-"@length": 0.043877, 
-"@source": "node64", 
+"@length": 0.043877,
+"@source": "node64",
 "@target": "node70"
 }
-}, 
+},
 "node65": {
 "edge65": {
-"@length": 0.017146, 
-"@source": "node65", 
+"@length": 0.017146,
+"@source": "node65",
 "@target": "node66"
-}, 
+},
 "edge66": {
-"@length": 0.013009, 
-"@source": "node65", 
+"@length": 0.013009,
+"@source": "node65",
 "@target": "node67"
 }
-}, 
+},
 "node67": {
 "edge67": {
-"@length": 0.022959, 
-"@source": "node67", 
+"@length": 0.022959,
+"@source": "node67",
 "@target": "node68"
-}, 
+},
 "edge68": {
-"@length": 0.003039, 
-"@source": "node67", 
+"@length": 0.003039,
+"@source": "node67",
 "@target": "node69"
 }
-}, 
+},
 "node70": {
 "edge70": {
-"@length": 0.063259, 
-"@source": "node70", 
+"@length": 0.063259,
+"@source": "node70",
 "@target": "node71"
-}, 
+},
 "edge71": {
-"@length": 0.020797, 
-"@source": "node70", 
+"@length": 0.020797,
+"@source": "node70",
 "@target": "node72"
 }
-}, 
+},
 "node72": {
 "edge72": {
-"@length": 0.043884, 
-"@source": "node72", 
+"@length": 0.043884,
+"@source": "node72",
 "@target": "node73"
-}, 
+},
 "edge75": {
-"@length": 0.012531, 
-"@source": "node72", 
+"@length": 0.012531,
+"@source": "node72",
 "@target": "node76"
 }
-}, 
+},
 "node73": {
 "edge73": {
-"@length": 0.000527, 
-"@source": "node73", 
+"@length": 0.000527,
+"@source": "node73",
 "@target": "node74"
-}, 
+},
 "edge74": {
-"@length": 0.000355, 
-"@source": "node73", 
+"@length": 0.000355,
+"@source": "node73",
 "@target": "node75"
 }
-}, 
+},
 "node76": {
 "edge76": {
-"@length": 0.044573, 
-"@source": "node76", 
+"@length": 0.044573,
+"@source": "node76",
 "@target": "node77"
-}, 
+},
 "edge77": {
-"@length": 0.020593, 
-"@source": "node76", 
+"@length": 0.020593,
+"@source": "node76",
 "@target": "node78"
 }
-}, 
+},
 "node78": {
 "edge78": {
-"@length": 0.012818, 
-"@source": "node78", 
+"@length": 0.012818,
+"@source": "node78",
 "@target": "node79"
-}, 
+},
 "edge79": {
-"@length": 0.011184, 
-"@source": "node78", 
+"@length": 0.011184,
+"@source": "node78",
 "@target": "node80"
 }
-}, 
+},
 "node8": {
 "edge8": {
-"@length": 0.032941, 
-"@source": "node8", 
+"@length": 0.032941,
+"@source": "node8",
 "@target": "node9"
-}, 
+},
 "edge9": {
-"@length": 0.020296, 
-"@source": "node8", 
+"@length": 0.020296,
+"@source": "node8",
 "@target": "node10"
 }
-}, 
+},
 "node81": {
 "edge81": {
-"@length": 0.09659, 
-"@source": "node81", 
+"@length": 0.09659,
+"@source": "node81",
 "@target": "node82"
-}, 
+},
 "edge82": {
-"@length": 0.002629, 
-"@source": "node81", 
+"@length": 0.002629,
+"@source": "node81",
 "@target": "node83"
 }
-}, 
+},
 "node83": {
 "edge83": {
-"@length": 0.018538, 
-"@source": "node83", 
+"@length": 0.018538,
+"@source": "node83",
 "@target": "node84"
-}, 
+},
 "edge92": {
-"@length": 0.015127, 
-"@source": "node83", 
+"@length": 0.015127,
+"@source": "node83",
 "@target": "node93"
 }
-}, 
+},
 "node84": {
 "edge84": {
-"@length": 0.057636, 
-"@source": "node84", 
+"@length": 0.057636,
+"@source": "node84",
 "@target": "node85"
-}, 
+},
 "edge85": {
-"@length": 0.005349, 
-"@source": "node84", 
+"@length": 0.005349,
+"@source": "node84",
 "@target": "node86"
 }
-}, 
+},
 "node86": {
 "edge86": {
-"@length": 0.00498, 
-"@source": "node86", 
+"@length": 0.00498,
+"@source": "node86",
 "@target": "node87"
-}, 
+},
 "edge89": {
-"@length": 0.016047, 
-"@source": "node86", 
+"@length": 0.016047,
+"@source": "node86",
 "@target": "node90"
 }
-}, 
+},
 "node87": {
 "edge87": {
-"@length": 0.053578, 
-"@source": "node87", 
+"@length": 0.053578,
+"@source": "node87",
 "@target": "node88"
-}, 
+},
 "edge88": {
-"@length": 0.057186, 
-"@source": "node87", 
+"@length": 0.057186,
+"@source": "node87",
 "@target": "node89"
 }
-}, 
+},
 "node90": {
 "edge90": {
-"@length": 0.041079, 
-"@source": "node90", 
+"@length": 0.041079,
+"@source": "node90",
 "@target": "node91"
-}, 
+},
 "edge91": {
-"@length": 0.033891, 
-"@source": "node90", 
+"@length": 0.033891,
+"@source": "node90",
 "@target": "node92"
 }
-}, 
+},
 "node93": {
 "edge93": {
-"@length": 0.054844, 
-"@source": "node93", 
+"@length": 0.054844,
+"@source": "node93",
 "@target": "node94"
-}, 
+},
 "edge94": {
-"@length": 0.008145, 
-"@source": "node93", 
+"@length": 0.008145,
+"@source": "node93",
 "@target": "node95"
 }
-}, 
+},
 "node95": {
 "edge95": {
-"@length": 0.05167, 
-"@source": "node95", 
+"@length": 0.05167,
+"@source": "node95",
 "@target": "node96"
-}, 
+},
 "edge96": {
-"@length": 0.051513, 
-"@source": "node95", 
+"@length": 0.051513,
+"@source": "node95",
 "@target": "node97"
 }
 }
-}, 
+},
 "nodeById": {
 "node1": {
 "@root": true
-}, 
-"node10": {}, 
+},
+"node10": {},
 "node11": {
 "@otu": "otu47"
-}, 
+},
 "node12": {
 "@otu": "otu45"
-}, 
-"node13": {}, 
+},
+"node13": {},
 "node14": {
 "@otu": "otu19"
-}, 
-"node15": {}, 
-"node16": {}, 
+},
+"node15": {},
+"node16": {},
 "node17": {
 "@otu": "otu48"
-}, 
-"node18": {}, 
-"node19": {}, 
-"node2": {}, 
+},
+"node18": {},
+"node19": {},
+"node2": {},
 "node20": {
 "@otu": "otu35"
-}, 
-"node21": {}, 
+},
+"node21": {},
 "node22": {
 "@otu": "otu34"
-}, 
+},
 "node23": {
 "@otu": "otu14"
-}, 
-"node24": {}, 
-"node25": {}, 
+},
+"node24": {},
+"node25": {},
 "node26": {
 "@otu": "otu33"
-}, 
+},
 "node27": {
 "@otu": "otu20"
-}, 
-"node28": {}, 
+},
+"node28": {},
 "node29": {
 "@otu": "otu36"
-}, 
+},
 "node3": {
 "@otu": "otu42"
-}, 
+},
 "node30": {
 "@otu": "otu37"
-}, 
-"node31": {}, 
-"node32": {}, 
-"node33": {}, 
-"node34": {}, 
-"node35": {}, 
+},
+"node31": {},
+"node32": {},
+"node33": {},
+"node34": {},
+"node35": {},
 "node36": {
 "@otu": "otu43"
-}, 
+},
 "node37": {
 "@otu": "otu41"
-}, 
-"node38": {}, 
-"node39": {}, 
+},
+"node38": {},
+"node39": {},
 "node4": {
 "@otu": "otu40"
-}, 
-"node40": {}, 
+},
+"node40": {},
 "node41": {
 "@otu": "otu22"
-}, 
+},
 "node42": {
 "@otu": "otu26"
-}, 
-"node43": {}, 
+},
+"node43": {},
 "node44": {
 "@otu": "otu27"
-}, 
-"node45": {}, 
+},
+"node45": {},
 "node46": {
 "@otu": "otu24"
-}, 
+},
 "node47": {
 "@otu": "otu23"
-}, 
-"node48": {}, 
+},
+"node48": {},
 "node49": {
 "@otu": "otu21"
-}, 
-"node5": {}, 
-"node50": {}, 
+},
+"node5": {},
+"node50": {},
 "node51": {
 "@otu": "otu25"
-}, 
+},
 "node52": {
 "@otu": "otu28"
-}, 
-"node53": {}, 
+},
+"node53": {},
 "node54": {
 "@otu": "otu31"
-}, 
+},
 "node55": {
 "@otu": "otu30"
-}, 
-"node56": {}, 
+},
+"node56": {},
 "node57": {
 "@otu": "otu38"
-}, 
+},
 "node58": {
 "@otu": "otu39"
-}, 
-"node59": {}, 
-"node6": {}, 
-"node60": {}, 
+},
+"node59": {},
+"node6": {},
+"node60": {},
 "node61": {
 "@otu": "otu32"
-}, 
+},
 "node62": {
 "@otu": "otu29"
-}, 
-"node63": {}, 
-"node64": {}, 
-"node65": {}, 
+},
+"node63": {},
+"node64": {},
+"node65": {},
 "node66": {
 "@otu": "otu18"
-}, 
-"node67": {}, 
+},
+"node67": {},
 "node68": {
 "@otu": "otu17"
-}, 
+},
 "node69": {
 "@otu": "otu16"
-}, 
+},
 "node7": {
 "@otu": "otu44"
-}, 
-"node70": {}, 
+},
+"node70": {},
 "node71": {
 "@otu": "otu49"
-}, 
-"node72": {}, 
-"node73": {}, 
+},
+"node72": {},
+"node73": {},
 "node74": {
 "@otu": "otu13"
-}, 
+},
 "node75": {
 "@otu": "otu9"
-}, 
-"node76": {}, 
+},
+"node76": {},
 "node77": {
 "@otu": "otu12"
-}, 
-"node78": {}, 
+},
+"node78": {},
 "node79": {
 "@otu": "otu10"
-}, 
-"node8": {}, 
+},
+"node8": {},
 "node80": {
 "@otu": "otu11"
-}, 
-"node81": {}, 
+},
+"node81": {},
 "node82": {
 "@otu": "otu15"
-}, 
-"node83": {}, 
-"node84": {}, 
+},
+"node83": {},
+"node84": {},
 "node85": {
 "@otu": "otu8"
-}, 
-"node86": {}, 
-"node87": {}, 
+},
+"node86": {},
+"node87": {},
 "node88": {
 "@otu": "otu3"
-}, 
+},
 "node89": {
 "@otu": "otu4"
-}, 
+},
 "node9": {
 "@otu": "otu46"
-}, 
-"node90": {}, 
+},
+"node90": {},
 "node91": {
 "@otu": "otu6"
-}, 
+},
 "node92": {
 "@otu": "otu2"
-}, 
-"node93": {}, 
+},
+"node93": {},
 "node94": {
 "@otu": "otu5"
-}, 
-"node95": {}, 
+},
+"node95": {},
 "node96": {
 "@otu": "otu1"
-}, 
+},
 "node97": {
 "@otu": "otu7"
 }
+}
+},
+"tree2": {
+"@label": "Figure S8",
+"@xsi:type": "nex:FloatTree",
+"^ot:branchLengthDescription": "",
+"^ot:branchLengthMode": "ot:undefined",
+"^ot:curatedType": "SVDQuartets",
+"^ot:inGroupClade": "node104",
+"^ot:nodeLabelMode": "",
+"^ot:nodeLabelTimeUnit": "",
+"^ot:outGroupEdge": "",
+"^ot:reasonsToExcludeFromSynthesis": [],
+"^ot:rootNodeId": "node98",
+"^ot:specifiedRoot": "node98",
+"^ot:tag": [],
+"^ot:unrootedTree": false,
+"edgeBySourceId": {
+"node101": {
+"edge100": {
+"@source": "node101",
+"@target": "node102"
+},
+"edge101": {
+"@source": "node101",
+"@target": "node103"
+}
+},
+"node104": {
+"edge103": {
+"@source": "node104",
+"@target": "node105"
+},
+"edge106": {
+"@source": "node104",
+"@target": "node108"
+}
+},
+"node105": {
+"edge104": {
+"@source": "node105",
+"@target": "node106"
+},
+"edge105": {
+"@source": "node105",
+"@target": "node107"
+}
+},
+"node108": {
+"edge107": {
+"@source": "node108",
+"@target": "node109"
+},
+"edge114": {
+"@source": "node108",
+"@target": "node116"
+}
+},
+"node109": {
+"edge108": {
+"@source": "node109",
+"@target": "node110"
+},
+"edge109": {
+"@source": "node109",
+"@target": "node111"
+}
+},
+"node111": {
+"edge110": {
+"@source": "node111",
+"@target": "node112"
+},
+"edge111": {
+"@source": "node111",
+"@target": "node113"
+}
+},
+"node113": {
+"edge112": {
+"@source": "node113",
+"@target": "node114"
+},
+"edge113": {
+"@source": "node113",
+"@target": "node115"
+}
+},
+"node116": {
+"edge115": {
+"@source": "node116",
+"@target": "node117"
+},
+"edge116": {
+"@source": "node116",
+"@target": "node118"
+}
+},
+"node118": {
+"edge117": {
+"@source": "node118",
+"@target": "node119"
+},
+"edge118": {
+"@source": "node118",
+"@target": "node120"
+}
+},
+"node120": {
+"edge119": {
+"@source": "node120",
+"@target": "node121"
+},
+"edge140": {
+"@source": "node120",
+"@target": "node142"
+}
+},
+"node121": {
+"edge120": {
+"@source": "node121",
+"@target": "node122"
+},
+"edge139": {
+"@source": "node121",
+"@target": "node141"
+}
+},
+"node122": {
+"edge121": {
+"@source": "node122",
+"@target": "node123"
+},
+"edge132": {
+"@source": "node122",
+"@target": "node134"
+}
+},
+"node123": {
+"edge122": {
+"@source": "node123",
+"@target": "node124"
+},
+"edge127": {
+"@source": "node123",
+"@target": "node129"
+}
+},
+"node124": {
+"edge123": {
+"@source": "node124",
+"@target": "node125"
+},
+"edge124": {
+"@source": "node124",
+"@target": "node126"
+}
+},
+"node126": {
+"edge125": {
+"@source": "node126",
+"@target": "node127"
+},
+"edge126": {
+"@source": "node126",
+"@target": "node128"
+}
+},
+"node129": {
+"edge128": {
+"@source": "node129",
+"@target": "node130"
+},
+"edge129": {
+"@source": "node129",
+"@target": "node131"
+}
+},
+"node131": {
+"edge130": {
+"@source": "node131",
+"@target": "node132"
+},
+"edge131": {
+"@source": "node131",
+"@target": "node133"
+}
+},
+"node134": {
+"edge133": {
+"@source": "node134",
+"@target": "node135"
+},
+"edge138": {
+"@source": "node134",
+"@target": "node140"
+}
+},
+"node135": {
+"edge134": {
+"@source": "node135",
+"@target": "node136"
+},
+"edge135": {
+"@source": "node135",
+"@target": "node137"
+}
+},
+"node137": {
+"edge136": {
+"@source": "node137",
+"@target": "node138"
+},
+"edge137": {
+"@source": "node137",
+"@target": "node139"
+}
+},
+"node142": {
+"edge141": {
+"@source": "node142",
+"@target": "node143"
+},
+"edge142": {
+"@source": "node142",
+"@target": "node144"
+}
+},
+"node144": {
+"edge143": {
+"@source": "node144",
+"@target": "node145"
+},
+"edge144": {
+"@source": "node144",
+"@target": "node146"
+}
+},
+"node146": {
+"edge145": {
+"@source": "node146",
+"@target": "node147"
+},
+"edge148": {
+"@source": "node146",
+"@target": "node150"
+}
+},
+"node147": {
+"edge146": {
+"@source": "node147",
+"@target": "node148"
+},
+"edge147": {
+"@source": "node147",
+"@target": "node149"
+}
+},
+"node150": {
+"edge149": {
+"@source": "node150",
+"@target": "node151"
+},
+"edge172": {
+"@source": "node150",
+"@target": "node174"
+}
+},
+"node151": {
+"edge150": {
+"@source": "node151",
+"@target": "node152"
+},
+"edge151": {
+"@source": "node151",
+"@target": "node153"
+}
+},
+"node153": {
+"edge152": {
+"@source": "node153",
+"@target": "node154"
+},
+"edge155": {
+"@source": "node153",
+"@target": "node157"
+}
+},
+"node154": {
+"edge153": {
+"@source": "node154",
+"@target": "node155"
+},
+"edge154": {
+"@source": "node154",
+"@target": "node156"
+}
+},
+"node157": {
+"edge156": {
+"@source": "node157",
+"@target": "node158"
+},
+"edge167": {
+"@source": "node157",
+"@target": "node169"
+}
+},
+"node158": {
+"edge157": {
+"@source": "node158",
+"@target": "node159"
+},
+"edge166": {
+"@source": "node158",
+"@target": "node168"
+}
+},
+"node159": {
+"edge158": {
+"@source": "node159",
+"@target": "node160"
+},
+"edge161": {
+"@source": "node159",
+"@target": "node163"
+}
+},
+"node160": {
+"edge159": {
+"@source": "node160",
+"@target": "node161"
+},
+"edge160": {
+"@source": "node160",
+"@target": "node162"
+}
+},
+"node163": {
+"edge162": {
+"@source": "node163",
+"@target": "node164"
+},
+"edge163": {
+"@source": "node163",
+"@target": "node165"
+}
+},
+"node165": {
+"edge164": {
+"@source": "node165",
+"@target": "node166"
+},
+"edge165": {
+"@source": "node165",
+"@target": "node167"
+}
+},
+"node169": {
+"edge168": {
+"@source": "node169",
+"@target": "node170"
+},
+"edge169": {
+"@source": "node169",
+"@target": "node171"
+}
+},
+"node171": {
+"edge170": {
+"@source": "node171",
+"@target": "node172"
+},
+"edge171": {
+"@source": "node171",
+"@target": "node173"
+}
+},
+"node174": {
+"edge173": {
+"@source": "node174",
+"@target": "node175"
+},
+"edge178": {
+"@source": "node174",
+"@target": "node180"
+}
+},
+"node175": {
+"edge174": {
+"@source": "node175",
+"@target": "node176"
+},
+"edge177": {
+"@source": "node175",
+"@target": "node179"
+}
+},
+"node176": {
+"edge175": {
+"@source": "node176",
+"@target": "node177"
+},
+"edge176": {
+"@source": "node176",
+"@target": "node178"
+}
+},
+"node180": {
+"edge179": {
+"@source": "node180",
+"@target": "node181"
+},
+"edge192": {
+"@source": "node180",
+"@target": "node194"
+}
+},
+"node181": {
+"edge180": {
+"@source": "node181",
+"@target": "node182"
+},
+"edge185": {
+"@source": "node181",
+"@target": "node187"
+}
+},
+"node182": {
+"edge181": {
+"@source": "node182",
+"@target": "node183"
+},
+"edge182": {
+"@source": "node182",
+"@target": "node184"
+}
+},
+"node184": {
+"edge183": {
+"@source": "node184",
+"@target": "node185"
+},
+"edge184": {
+"@source": "node184",
+"@target": "node186"
+}
+},
+"node187": {
+"edge186": {
+"@source": "node187",
+"@target": "node188"
+},
+"edge189": {
+"@source": "node187",
+"@target": "node191"
+}
+},
+"node188": {
+"edge187": {
+"@source": "node188",
+"@target": "node189"
+},
+"edge188": {
+"@source": "node188",
+"@target": "node190"
+}
+},
+"node191": {
+"edge190": {
+"@source": "node191",
+"@target": "node192"
+},
+"edge191": {
+"@source": "node191",
+"@target": "node193"
+}
+},
+"node194": {
+"edge193": {
+"@source": "node194",
+"@target": "node195"
+},
+"edge194": {
+"@source": "node194",
+"@target": "node196"
+}
+},
+"node196": {
+"edge195": {
+"@source": "node196",
+"@target": "node197"
+},
+"edge200": {
+"@source": "node196",
+"@target": "node202"
+}
+},
+"node197": {
+"edge196": {
+"@source": "node197",
+"@target": "node198"
+},
+"edge197": {
+"@source": "node197",
+"@target": "node199"
+}
+},
+"node199": {
+"edge198": {
+"@source": "node199",
+"@target": "node200"
+},
+"edge199": {
+"@source": "node199",
+"@target": "node201"
+}
+},
+"node202": {
+"edge201": {
+"@source": "node202",
+"@target": "node203"
+},
+"edge202": {
+"@source": "node202",
+"@target": "node204"
+}
+},
+"node204": {
+"edge203": {
+"@source": "node204",
+"@target": "node205"
+},
+"edge206": {
+"@source": "node204",
+"@target": "node208"
+}
+},
+"node205": {
+"edge204": {
+"@source": "node205",
+"@target": "node206"
+},
+"edge205": {
+"@source": "node205",
+"@target": "node207"
+}
+},
+"node208": {
+"edge207": {
+"@source": "node208",
+"@target": "node209"
+},
+"edge208": {
+"@source": "node208",
+"@target": "node210"
+}
+},
+"node210": {
+"edge209": {
+"@source": "node210",
+"@target": "node211"
+},
+"edge210": {
+"@source": "node210",
+"@target": "node212"
+}
+},
+"node98": {
+"edge102": {
+"@source": "node98",
+"@target": "node104"
+},
+"edge97": {
+"@source": "node98",
+"@target": "node99"
+}
+},
+"node99": {
+"edge98": {
+"@source": "node99",
+"@target": "node100"
+},
+"edge99": {
+"@source": "node99",
+"@target": "node101"
+}
+}
+},
+"nodeById": {
+"node100": {
+"@otu": "otu42"
+},
+"node101": {},
+"node102": {
+"@otu": "otu51"
+},
+"node103": {
+"@otu": "otu40"
+},
+"node104": {},
+"node105": {},
+"node106": {
+"@otu": "otu3"
+},
+"node107": {
+"@otu": "otu49"
+},
+"node108": {},
+"node109": {},
+"node110": {
+"@otu": "otu44"
+},
+"node111": {},
+"node112": {
+"@otu": "otu46"
+},
+"node113": {},
+"node114": {
+"@otu": "otu45"
+},
+"node115": {
+"@otu": "otu47"
+},
+"node116": {},
+"node117": {
+"@otu": "otu19"
+},
+"node118": {},
+"node119": {
+"@otu": "otu60"
+},
+"node120": {},
+"node121": {},
+"node122": {},
+"node123": {},
+"node124": {},
+"node125": {
+"@otu": "otu61"
+},
+"node126": {},
+"node127": {
+"@otu": "otu33"
+},
+"node128": {
+"@otu": "otu63"
+},
+"node129": {},
+"node130": {
+"@otu": "otu37"
+},
+"node131": {},
+"node132": {
+"@otu": "otu65"
+},
+"node133": {
+"@otu": "otu66"
+},
+"node134": {},
+"node135": {},
+"node136": {
+"@otu": "otu34"
+},
+"node137": {},
+"node138": {
+"@otu": "otu14"
+},
+"node139": {
+"@otu": "otu69"
+},
+"node140": {
+"@otu": "otu35"
+},
+"node141": {
+"@otu": "otu48"
+},
+"node142": {},
+"node143": {
+"@otu": "otu22"
+},
+"node144": {},
+"node145": {
+"@otu": "otu12"
+},
+"node146": {},
+"node147": {},
+"node148": {
+"@otu": "otu74"
+},
+"node149": {
+"@otu": "otu32"
+},
+"node150": {},
+"node151": {},
+"node152": {
+"@otu": "otu30"
+},
+"node153": {},
+"node154": {},
+"node155": {
+"@otu": "otu41"
+},
+"node156": {
+"@otu": "otu43"
+},
+"node157": {},
+"node158": {},
+"node159": {},
+"node160": {},
+"node161": {
+"@otu": "otu23"
+},
+"node162": {
+"@otu": "otu24"
+},
+"node163": {},
+"node164": {
+"@otu": "otu27"
+},
+"node165": {},
+"node166": {
+"@otu": "otu82"
+},
+"node167": {
+"@otu": "otu26"
+},
+"node168": {
+"@otu": "otu84"
+},
+"node169": {},
+"node170": {
+"@otu": "otu21"
+},
+"node171": {},
+"node172": {
+"@otu": "otu25"
+},
+"node173": {
+"@otu": "otu28"
+},
+"node174": {},
+"node175": {},
+"node176": {},
+"node177": {
+"@otu": "otu39"
+},
+"node178": {
+"@otu": "otu89"
+},
+"node179": {
+"@otu": "otu38"
+},
+"node180": {},
+"node181": {},
+"node182": {},
+"node183": {
+"@otu": "otu17"
+},
+"node184": {},
+"node185": {
+"@otu": "otu16"
+},
+"node186": {
+"@otu": "otu18"
+},
+"node187": {},
+"node188": {},
+"node189": {
+"@otu": "otu9"
+},
+"node190": {
+"@otu": "otu13"
+},
+"node191": {},
+"node192": {
+"@otu": "otu10"
+},
+"node193": {
+"@otu": "otu11"
+},
+"node194": {},
+"node195": {
+"@otu": "otu4"
+},
+"node196": {},
+"node197": {},
+"node198": {
+"@otu": "otu7"
+},
+"node199": {},
+"node200": {
+"@otu": "otu1"
+},
+"node201": {
+"@otu": "otu5"
+},
+"node202": {},
+"node203": {
+"@otu": "otu102"
+},
+"node204": {},
+"node205": {},
+"node206": {
+"@otu": "otu103"
+},
+"node207": {
+"@otu": "otu104"
+},
+"node208": {},
+"node209": {
+"@otu": "otu8"
+},
+"node210": {},
+"node211": {
+"@otu": "otu2"
+},
+"node212": {
+"@otu": "otu6"
+},
+"node98": {
+"@label": "Root",
+"@root": true
+},
+"node99": {}
 }
 }
 }
