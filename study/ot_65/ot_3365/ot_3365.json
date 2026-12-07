@@ -60,20 +60,30 @@
 "@humanMessageType": "NONE",
 "@severity": "INFO",
 "data": {
-"autoAcceptExactMatches": false,
+"autoAcceptExactMatches": true,
 "searchContext": {
-"$": "All life"
+"$": "Fungi"
 },
 "substitutions": {
 "substitution": [
 {
-"@active": false,
+"@active": true,
 "@valid": true,
 "new": {
-"$": ""
+"$": " $1 $2 $3 $4"
 },
 "old": {
-"$": ""
+"$": "^([A-Za-z]+)[ _]([a-z]+)[ _](var\\.)[ _]([a-z]+)[ _].*$"
+}
+},
+{
+"@active": true,
+"@valid": true,
+"new": {
+"$": "$1 $2"
+},
+"old": {
+"$": "^([A-Za-z]+)[ _]([a-z]+)[ _](?!var\\.).*$"
 }
 }
 ]
@@ -132,42 +142,58 @@
 {
 "@filename": "psilocybe_only_2983_concat_rooted.tre",
 "@size": 4640,
-"@type": "",
-"@url": "/curator/supporting_files/download/supporting_files.doc.a3974f1d5e559015.7073696c6f637962655f6f6e6c795f323938335f636f6e6361745f726f6f7465642e747265.tre",
+"@type": "newick",
+"@url": "/curator/download/supporting_files.doc.a2e25cb194f5dbcc.7073696c6f637962655f6f6e6c795f323938335f636f6e6361745f726f6f7465642e747265.tre",
 "description": {
 "$": "Main findings (Fig. 2). Concatenated 2,983-gene ML species tree of Psilocybe + 6 outgroups"
 },
-"sourceForTree": []
+"sourceForTree": [
+{
+"$": "tree2"
+}
+]
 },
 {
 "@filename": "SF 1- Concatenated Phylogenetic tree with all genomes.treefile",
 "@size": 5196,
-"@type": "",
-"@url": "/curator/supporting_files/download/supporting_files.doc.9c0c4e457ddd2856.534620312d20436f6e636174656e61746564205068796c6f67656e657469632074726565207769746820616c6c2067656e6f6d65732e7472656566696c65.txt",
+"@type": "newick",
+"@url": "/curator/download/supporting_files.doc.b51f40e287866439.534620312d20436f6e636174656e61746564205068796c6f67656e657469632074726565207769746820616c6c2067656e6f6d65732e7472656566696c65.txt",
 "description": {
 "$": "Same as main finding but includes the Deconica genomes"
 },
-"sourceForTree": []
+"sourceForTree": [
+{
+"$": "tree3"
+}
+]
 },
 {
 "@filename": "SF2- ASTRAL-III  Phylogenetic species with all genomes.tre",
 "@size": 4464,
-"@type": "",
-"@url": "/curator/supporting_files/download/supporting_files.doc.9b1fc21d9b1ecc2c.5346322d2041535452414c2d49494920205068796c6f67656e657469632073706563696573207769746820616c6c2067656e6f6d65732e747265.tre",
+"@type": "newick",
+"@url": "/curator/download/supporting_files.doc.a826436a30e334d2.5346322d2041535452414c2d49494920205068796c6f67656e657469632073706563696573207769746820616c6c2067656e6f6d65732e747265.tre",
 "description": {
 "$": "ASTRAL-III coalescent species"
 },
-"sourceForTree": []
+"sourceForTree": [
+{
+"$": "tree4"
+}
+]
 },
 {
 "@filename": "Psilocybe_top_100_mafft_mega_timetree.nwk",
 "@size": 3379,
-"@type": "",
-"@url": "/curator/supporting_files/download/supporting_files.doc.af41b9ad8af2d09a.5073696c6f637962655f746f705f3130305f6d616666745f6d6567615f74696d65747265652e6e776b.nwk",
+"@type": "newick",
+"@url": "/curator/download/supporting_files.doc.a7c297f9b0dfcd9f.5073696c6f637962655f746f705f3130305f6d616666745f6d6567615f74696d65747265652e6e776b.nwk",
 "description": {
 "$": "MEGA11 RelTime chronogram"
 },
-"sourceForTree": []
+"sourceForTree": [
+{
+"$": "tree5"
+}
+]
 }
 ]
 }
@@ -183,7 +209,7 @@
 ]
 },
 "^ot:candidateTreeForSynthesis": [],
-"^ot:comment": "DRYAD:  https://datadryad.org/dataset/doi:10.5061/dryad.tmpg4f52s",
+"^ot:comment": "DRYAD:  https://datadryad.org/dataset/doi:10.5061/dryad.tmpg4f52s\n\n4 tips in the Dryad Newick files retain original fungarium names that were morphologically redetermined by the authors. E.g. WTU-F-011245 (\"P. baeocystis\") -> P. cyanescens",
 "^ot:curatorName": [
 "Culi T"
 ],
@@ -212,24 +238,2417 @@
 "highestMintedElementIDs": {
 "agent": 0,
 "annotation": 0,
-"edge": 0,
+"edge": 681,
 "message": 0,
-"node": 0,
-"otu": 0,
-"otus": 1,
-"tree": 0,
-"trees": 1
+"node": 686,
+"otu": 346,
+"otus": 6,
+"tree": 5,
+"trees": 6
 },
 "otusById": {
 "otus1": {
-"otuById": {}
+"otuById": {
+"otu1": {
+"^ot:originalLabel": "Psilocybe singeri ISOTYPE NY-761622",
+"^ot:ottId": 4103555,
+"^ot:ottTaxonName": "Psilocybe singeri"
+},
+"otu10": {
+"^ot:originalLabel": "Psilocybe muliercula GAM00011071",
+"^ot:ottId": 4103367,
+"^ot:ottTaxonName": "Psilocybe muliercula"
+},
+"otu11": {
+"^ot:originalLabel": "Psilocybe zapotecorum GAM00011076",
+"^ot:ottId": 4103641,
+"^ot:ottTaxonName": "Psilocybe zapotecorum"
+},
+"otu12": {
+"^ot:originalLabel": "Psilocybe zapotecorum FFCL689",
+"^ot:ottId": 4103641,
+"^ot:ottTaxonName": "Psilocybe zapotecorum"
+},
+"otu126": {
+"^ot:originalLabel": "Psilocybe apelliculosa UBC-F17545"
+},
+"otu127": {
+"^ot:originalLabel": "Psilocybe clavata ISOTYPE NY-761604"
+},
+"otu128": {
+"^ot:originalLabel": "Psilocybe lazoi ISOTYPE NY-761614"
+},
+"otu129": {
+"^ot:originalLabel": "Psilocybe subpsilocybioides HOLOTYPE CFMR-PR-5689"
+},
+"otu13": {
+"^ot:originalLabel": "Psilocybe columbiana ISOTYPE NY-761607",
+"^ot:ottId": 4103464,
+"^ot:ottTaxonName": "Psilocybe columbiana"
+},
+"otu130": {
+"^ot:originalLabel": "Psilocybe.cf subviscida JAACJJ010000028.1 ncbiassembly"
+},
+"otu131": {
+"^ot:originalLabel": "Psilocybe subviscida VPI-F-0003697"
+},
+"otu132": {
+"^ot:originalLabel": "Psilocybe chionophila OSC-113991"
+},
+"otu133": {
+"^ot:originalLabel": "Psilocybe montana OSC-113978"
+},
+"otu134": {
+"^ot:originalLabel": "Psilocybe magica OSC-111954"
+},
+"otu135": {
+"^ot:originalLabel": "Psilocybe polytrichophila NY-1901129"
+},
+"otu136": {
+"^ot:originalLabel": "Psilocybe phyllogena OSC-114015"
+},
+"otu137": {
+"^ot:originalLabel": "Psilocybe fuliginosa NY-1901148"
+},
+"otu138": {
+"^ot:originalLabel": "Psilocybe rhomboidospora CMMF003424"
+},
+"otu139": {
+"^ot:originalLabel": "Psilocybe argentina SFSU-F-029894"
+},
+"otu14": {
+"^ot:originalLabel": "Psilocybe_hoogshagenii_var._convexa_ISOTYPE_NY-761612",
+"^ot:ottId": 5444764,
+"^ot:ottTaxonName": "Psilocybe hoogshagenii var. convexa"
+},
+"otu140": {
+"^ot:originalLabel": "Psilocybe subcoprophila UBC-F977"
+},
+"otu141": {
+"^ot:originalLabel": "Psilocybe laticystis UBC-F16759"
+},
+"otu143": {
+"^ot:originalLabel": "Psathyrella tuberosa WTU-F-011378"
+},
+"otu144": {
+"^ot:originalLabel": "Psilocybe strictipes WTU-F-011411"
+},
+"otu145": {
+"^ot:originalLabel": "Psilocybe sabulosa UBC-F13505"
+},
+"otu15": {
+"^ot:originalLabel": "Psilocybe argentipes NY-1595850",
+"^ot:ottId": 5686215,
+"^ot:ottTaxonName": "Psilocybe argentipes"
+},
+"otu158": {
+"^ot:originalLabel": "Psilocybe caerulescens var. mazatecorum SFSU-F-029971",
+"^ot:ottId": 741914,
+"^ot:ottTaxonName": "Psilocybe caerulescens"
+},
+"otu16": {
+"^ot:originalLabel": "Psilocybe angustipleurocystidiata ISOTYPE NY-761597",
+"^ot:ottId": 4103458,
+"^ot:ottTaxonName": "Psilocybe angustipleurocystidiata"
+},
+"otu165": {
+"^ot:originalLabel": "Psilocybe hoogshagenii var. convexa ISOTYPE NY-761612",
+"^ot:ottId": 5444764,
+"^ot:ottTaxonName": "Psilocybe hoogshagenii var. convexa"
+},
+"otu169": {
+"^ot:originalLabel": "Psilocybe fagicola var. mesocystidiata NY-761608",
+"^ot:ottId": 4103460,
+"^ot:ottTaxonName": "Psilocybe fagicola"
+},
+"otu17": {
+"^ot:originalLabel": "Psilocybe acutissima GAM00011063",
+"^ot:ottId": 4103676,
+"^ot:ottTaxonName": "Psilocybe hoogshagenii"
+},
+"otu18": {
+"^ot:originalLabel": "Psilocybe hoogshageni SFSU-F-029980",
+"^ot:ottId": 4103676,
+"^ot:ottTaxonName": "Psilocybe hoogshagenii"
+},
+"otu183": {
+"^ot:originalLabel": "Psilocybe liniformans var. americana NY-1797145",
+"^ot:ottId": 194914,
+"^ot:ottTaxonName": "Psilocybe liniformans"
+},
+"otu19": {
+"^ot:originalLabel": "Psilocybe subhoogshagenii NY-915004",
+"^ot:ottId": 4103477,
+"^ot:ottTaxonName": "Psilocybe subhoogshagenii"
+},
+"otu194": {
+"^ot:originalLabel": "Psilocybe aztecorum var. bonetii NY-1595856",
+"^ot:ottId": 4103360,
+"^ot:ottTaxonName": "Psilocybe bonetii"
+},
+"otu2": {
+"^ot:originalLabel": "Psilocybe pleurocystidiosa ISOTYPE NY-761619",
+"^ot:ottId": 4103503,
+"^ot:ottTaxonName": "Psilocybe pleurocystidiosa"
+},
+"otu20": {
+"^ot:originalLabel": "Psilocybe galindii ISOTYPE NY-761609",
+"^ot:ottId": 4103378,
+"^ot:ottTaxonName": "Psilocybe galindoi"
+},
+"otu200": {
+"^ot:originalLabel": "Psilocybe cyanescens NHYD01003446.1 ncbiassembly",
+"^ot:ottId": 700857,
+"^ot:ottTaxonName": "Psilocybe cyanescens"
+},
+"otu21": {
+"^ot:originalLabel": "Psilocybe mexicana IBUG-13593",
+"^ot:ottId": 741898,
+"^ot:ottTaxonName": "Psilocybe mexicana"
+},
+"otu213": {
+"^ot:originalLabel": "Psilocybe tuberosa WTU-F-011378"
+},
+"otu22": {
+"^ot:originalLabel": "Psilocybe tampanensis UBC-F10177",
+"^ot:ottId": 143564,
+"^ot:ottTaxonName": "Psilocybe tampanensis"
+},
+"otu23": {
+"^ot:originalLabel": "Psilocybe weilii ISOTYPE WTU-F-063525",
+"^ot:ottId": 4103381,
+"^ot:ottTaxonName": "Psilocybe weilii"
+},
+"otu24": {
+"^ot:originalLabel": "Psilocybe_caerulescens_var._mazatecorum_SFSU-F-029971",
+"^ot:ottId": 741914,
+"^ot:ottTaxonName": "Psilocybe caerulescens"
+},
+"otu25": {
+"^ot:originalLabel": "Psilocybe caerulescens NY-1920304",
+"^ot:ottId": 741914,
+"^ot:ottTaxonName": "Psilocybe caerulescens"
+},
+"otu26": {
+"^ot:originalLabel": "Psilocybe wrightii ISOTYPE NY-761629",
+"^ot:ottId": 4103663,
+"^ot:ottTaxonName": "Psilocybe wrightii"
+},
+"otu27": {
+"^ot:originalLabel": "Psilocybe congolensis ISOTYPE NY-1652567",
+"^ot:ottId": 6381444,
+"^ot:ottTaxonName": "Psilocybe congolensis"
+},
+"otu28": {
+"^ot:originalLabel": "Psilocybe samuiensis WTU-F-055014",
+"^ot:ottId": 201492,
+"^ot:ottTaxonName": "Psilocybe samuiensis"
+},
+"otu29": {
+"^ot:originalLabel": "Psilocybe callosa NY-1595861",
+"^ot:ottId": 5306317,
+"^ot:ottTaxonName": "Psilocybe callosa"
+},
+"otu3": {
+"^ot:originalLabel": "Psilocybe heimii ISOTYPE NY-761610",
+"^ot:ottId": 4103424,
+"^ot:ottTaxonName": "Psilocybe heimii"
+},
+"otu30": {
+"^ot:originalLabel": "Psilocybe subfimetaria SFSU-F-029945",
+"^ot:ottId": 4103532,
+"^ot:ottTaxonName": "Psilocybe subfimetaria"
+},
+"otu308": {
+"^ot:originalLabel": "Psilocybe yungensis GAM00011075"
+},
+"otu31": {
+"^ot:originalLabel": "Psilocybe_liniformans_var._americana_NY-1797145",
+"^ot:ottId": 194914,
+"^ot:ottTaxonName": "Psilocybe liniformans"
+},
+"otu32": {
+"^ot:originalLabel": "Psilocybe semilanceata SFSU-F-029972",
+"^ot:ottId": 769029,
+"^ot:ottTaxonName": "Psilocybe semilanceata"
+},
+"otu33": {
+"^ot:originalLabel": "Psilocybe cyanofibrillosa ISOTYPE NY-761605",
+"^ot:ottId": 4103522,
+"^ot:ottTaxonName": "Psilocybe cyanofibrillosa"
+},
+"otu337": {
+"^ot:originalLabel": "Psilocybe azurescens Lg-bg-ut",
+"^ot:ottId": 700858,
+"^ot:ottTaxonName": "Psilocybe azurescens"
+},
+"otu338": {
+"^ot:originalLabel": "Psilocybe hopii ISOTYPE XAL-",
+"^ot:ottId": 5306300,
+"^ot:ottTaxonName": "Psilocybe hopii"
+},
+"otu34": {
+"^ot:originalLabel": "Psilocybe stuntzii WTU-F-011520",
+"^ot:ottId": 751665,
+"^ot:ottTaxonName": "Psilocybe stuntzii"
+},
+"otu35": {
+"^ot:originalLabel": "Psilocybe pelliculosa WTU-F-012331",
+"^ot:ottId": 61659,
+"^ot:ottTaxonName": "Psilocybe pelliculosa"
+},
+"otu36": {
+"^ot:originalLabel": "Psilocybe fimetaria UBC-F30923",
+"^ot:ottId": 194916,
+"^ot:ottTaxonName": "Psilocybe fimetaria"
+},
+"otu37": {
+"^ot:originalLabel": "Psilocybe caerulipes PUL00030154",
+"^ot:ottId": 61660,
+"^ot:ottTaxonName": "Psilocybe caerulipes"
+},
+"otu38": {
+"^ot:originalLabel": "Psilocybe silvatica VPI-F-0003693",
+"^ot:ottId": 61660,
+"^ot:ottTaxonName": "Psilocybe caerulipes"
+},
+"otu39": {
+"^ot:originalLabel": "Psilocybe quebecensis NY-1901130",
+"^ot:ottId": 61660,
+"^ot:ottTaxonName": "Psilocybe caerulipes"
+},
+"otu4": {
+"^ot:originalLabel": "Psilocybe guilartensis PARATYPE CFMR-PR-5680",
+"^ot:ottId": 4103455,
+"^ot:ottTaxonName": "Psilocybe guilartensis"
+},
+"otu40": {
+"^ot:originalLabel": "Psilocybe cyanescens ALI",
+"^ot:ottId": 700857,
+"^ot:ottTaxonName": "Psilocybe cyanescens"
+},
+"otu41": {
+"^ot:originalLabel": "Psilocybe baeocystis WTU-F-011245",
+"^ot:ottId": 700857,
+"^ot:ottTaxonName": "Psilocybe cyanescens"
+},
+"otu42": {
+"^ot:originalLabel": "Psilocybe_cyanescens_NHYD01003446.1_ncbiassembly",
+"^ot:ottId": 700857,
+"^ot:ottTaxonName": "Psilocybe cyanescens"
+},
+"otu43": {
+"^ot:originalLabel": "Psilocybe cyanescens WTU-F-011306",
+"^ot:ottId": 700857,
+"^ot:ottTaxonName": "Psilocybe cyanescens"
+},
+"otu44": {
+"^ot:originalLabel": "Psilocybe azurescens UT-M0001775",
+"^ot:ottId": 700858,
+"^ot:ottTaxonName": "Psilocybe azurescens"
+},
+"otu45": {
+"^ot:originalLabel": "Psilocybe azurescens WTU-F19095-HOLOTYPE",
+"^ot:ottId": 700858,
+"^ot:ottTaxonName": "Psilocybe azurescens"
+},
+"otu46": {
+"^ot:originalLabel": "Psicub1 1",
+"^ot:ottId": 194917,
+"^ot:ottTaxonName": "Psilocybe cubensis"
+},
+"otu47": {
+"^ot:originalLabel": "Psilocybe cubensis IBUG-4367",
+"^ot:ottId": 194917,
+"^ot:ottTaxonName": "Psilocybe cubensis"
+},
+"otu48": {
+"^ot:originalLabel": "Psilocybe subcubensis SFSU-29974",
+"^ot:ottId": 393537,
+"^ot:ottTaxonName": "Psilocybe subcubensis"
+},
+"otu49": {
+"^ot:originalLabel": "Psilocybe ovoideocystidiata ISOTYPE XAL-51B",
+"^ot:ottId": 1051230,
+"^ot:ottTaxonName": "Psilocybe ovoideocystidiata"
+},
+"otu5": {
+"^ot:originalLabel": "Psilocybe_fagicola_var._mesocystidiata_NY-761608",
+"^ot:ottId": 4103460,
+"^ot:ottTaxonName": "Psilocybe fagicola"
+},
+"otu50": {
+"^ot:originalLabel": "Psilocybe hopii ISOTYPE XAL- ",
+"^ot:ottId": 5306300,
+"^ot:ottTaxonName": "Psilocybe hopii"
+},
+"otu51": {
+"^ot:originalLabel": "Psilocybe arcana ISOTYPE SFSU-F-000737",
+"^ot:ottId": 15855,
+"^ot:ottTaxonName": "Psilocybe arcana"
+},
+"otu52": {
+"^ot:originalLabel": "Psilocybe moravica ISOTYPE SFSU-F-000732",
+"^ot:ottId": 536775,
+"^ot:ottTaxonName": "Psilocybe moravica"
+},
+"otu53": {
+"^ot:originalLabel": "Psilocybe bohemica SFSU-F-029930",
+"^ot:ottId": 15853,
+"^ot:ottTaxonName": "Psilocybe bohemica"
+},
+"otu54": {
+"^ot:originalLabel": "Psiser1",
+"^ot:ottId": 536777,
+"^ot:ottTaxonName": "Psilocybe serbica"
+},
+"otu55": {
+"^ot:originalLabel": "Psilocybe aztecorum SFSU-F-029933",
+"^ot:ottId": 4103621,
+"^ot:ottTaxonName": "Psilocybe aztecorum"
+},
+"otu56": {
+"^ot:originalLabel": "Psilocybe_aztecorum_var._bonetii_NY-1595856",
+"^ot:ottId": 4103360,
+"^ot:ottTaxonName": "Psilocybe bonetii"
+},
+"otu57": {
+"^ot:originalLabel": "Gymjun1",
+"^ot:ottId": 112257,
+"^ot:ottTaxonName": "Gymnopilus junonius"
+},
+"otu58": {
+"^ot:originalLabel": "Gymch1",
+"^ot:ottId": 3813310,
+"^ot:ottTaxonName": "Gymnopilus chrysopellus"
+},
+"otu59": {
+"^ot:originalLabel": "Galma1",
+"^ot:ottId": 666161,
+"^ot:ottTaxonName": "Galerina marginata"
+},
+"otu6": {
+"^ot:originalLabel": "Psilocybe xalapensis ISOTYPE NY-761630",
+"^ot:ottId": 4103671,
+"^ot:ottTaxonName": "Psilocybe xalapensis"
+},
+"otu60": {
+"^ot:originalLabel": "Phoaln1",
+"^ot:ottId": 112255,
+"^ot:ottTaxonName": "Pholiota alnicola"
+},
+"otu61": {
+"^ot:originalLabel": "Hebcy2",
+"^ot:ottId": 375325,
+"^ot:ottTaxonName": "Hebeloma cylindrosporum"
+},
+"otu62": {
+"^ot:originalLabel": "Agrped1",
+"^ot:ottId": 58501,
+"^ot:ottTaxonName": "Agrocybe pediades"
+},
+"otu7": {
+"^ot:originalLabel": "Psilocybe portoricensis CFMR-PR-4572",
+"^ot:ottId": 4103703,
+"^ot:ottTaxonName": "Psilocybe portoricensis"
+},
+"otu8": {
+"^ot:originalLabel": "Psilocybe subyungensis ISOTYPE NY-1197500",
+"^ot:ottId": 4103536,
+"^ot:ottTaxonName": "Psilocybe subyungensis"
+},
+"otu9": {
+"^ot:originalLabel": "Psilocybe yungensis SFSU-29944",
+"^ot:ottId": 4103491,
+"^ot:ottTaxonName": "Psilocybe yungensis"
+}
+}
 }
 },
 "treesById": {
 "trees1": {
 "@otus": "otus1",
-"^ot:treeElementOrder": [],
-"treeById": {}
+"^ot:treeElementOrder": [
+"tree2",
+"tree5"
+],
+"treeById": {
+"tree2": {
+"@label": "psilocybe_only_2983_concat_rooted ML (tree2)",
+"@xsi:type": "nex:FloatTree",
+"^ot:branchLengthDescription": "",
+"^ot:branchLengthMode": "ot:substitutionCount",
+"^ot:curatedType": "Maximum likelihood ",
+"^ot:inGroupClade": "node125",
+"^ot:nodeLabelMode": "",
+"^ot:nodeLabelTimeUnit": "",
+"^ot:outGroupEdge": "",
+"^ot:reasonsToExcludeFromSynthesis": [],
+"^ot:rootNodeId": "node124",
+"^ot:specifiedRoot": "node124",
+"^ot:tag": [],
+"^ot:unrootedTree": false,
+"edgeBySourceId": {
+"node124": {
+"edge123": {
+"@length": 0.050832,
+"@source": "node124",
+"@target": "node125"
+},
+"edge234": {
+"@length": 0.050832,
+"@source": "node124",
+"@target": "node236"
+}
+},
+"node125": {
+"edge124": {
+"@length": 0.105833,
+"@source": "node125",
+"@target": "node126"
+},
+"edge201": {
+"@length": 0.120806,
+"@source": "node125",
+"@target": "node203"
+}
+},
+"node126": {
+"edge125": {
+"@length": 0.139335,
+"@source": "node126",
+"@target": "node127"
+},
+"edge180": {
+"@length": 0.020255,
+"@source": "node126",
+"@target": "node182"
+}
+},
+"node127": {
+"edge126": {
+"@length": 0.010368,
+"@source": "node127",
+"@target": "node128"
+},
+"edge157": {
+"@length": 0.034076,
+"@source": "node127",
+"@target": "node159"
+}
+},
+"node128": {
+"edge127": {
+"@length": 0.104899,
+"@source": "node128",
+"@target": "node129"
+},
+"edge144": {
+"@length": 0.035282,
+"@source": "node128",
+"@target": "node146"
+}
+},
+"node129": {
+"edge128": {
+"@length": 0.005791,
+"@source": "node129",
+"@target": "node130"
+},
+"edge139": {
+"@length": 0.002256,
+"@source": "node129",
+"@target": "node141"
+}
+},
+"node130": {
+"edge129": {
+"@length": 0.009324,
+"@source": "node130",
+"@target": "node131"
+},
+"edge136": {
+"@length": 0.03993,
+"@source": "node130",
+"@target": "node138"
+}
+},
+"node131": {
+"edge130": {
+"@length": 0.004928,
+"@source": "node131",
+"@target": "node132"
+},
+"edge135": {
+"@length": 0.013997,
+"@source": "node131",
+"@target": "node137"
+}
+},
+"node132": {
+"edge131": {
+"@length": 0.002409,
+"@source": "node132",
+"@target": "node133"
+},
+"edge134": {
+"@length": 0.01039,
+"@source": "node132",
+"@target": "node136"
+}
+},
+"node133": {
+"edge132": {
+"@length": 0.012342,
+"@source": "node133",
+"@target": "node134"
+},
+"edge133": {
+"@length": 0.009097,
+"@source": "node133",
+"@target": "node135"
+}
+},
+"node138": {
+"edge137": {
+"@length": 0.011691,
+"@source": "node138",
+"@target": "node139"
+},
+"edge138": {
+"@length": 0.016095,
+"@source": "node138",
+"@target": "node140"
+}
+},
+"node141": {
+"edge140": {
+"@length": 0.015807,
+"@source": "node141",
+"@target": "node142"
+},
+"edge143": {
+"@length": 0.024654,
+"@source": "node141",
+"@target": "node145"
+}
+},
+"node142": {
+"edge141": {
+"@length": 0.013377,
+"@source": "node142",
+"@target": "node143"
+},
+"edge142": {
+"@length": 0.013393,
+"@source": "node142",
+"@target": "node144"
+}
+},
+"node146": {
+"edge145": {
+"@length": 0.042276,
+"@source": "node146",
+"@target": "node147"
+},
+"edge156": {
+"@length": 0.029516,
+"@source": "node146",
+"@target": "node158"
+}
+},
+"node147": {
+"edge146": {
+"@length": 0.006252,
+"@source": "node147",
+"@target": "node148"
+},
+"edge155": {
+"@length": 0.027039,
+"@source": "node147",
+"@target": "node157"
+}
+},
+"node148": {
+"edge147": {
+"@length": 0.01966,
+"@source": "node148",
+"@target": "node149"
+},
+"edge152": {
+"@length": 0.008985,
+"@source": "node148",
+"@target": "node154"
+}
+},
+"node149": {
+"edge148": {
+"@length": 0.000673,
+"@source": "node149",
+"@target": "node150"
+},
+"edge151": {
+"@length": 0.001731,
+"@source": "node149",
+"@target": "node153"
+}
+},
+"node150": {
+"edge149": {
+"@length": 0.003311,
+"@source": "node150",
+"@target": "node151"
+},
+"edge150": {
+"@length": 0.001734,
+"@source": "node150",
+"@target": "node152"
+}
+},
+"node154": {
+"edge153": {
+"@length": 0.01752,
+"@source": "node154",
+"@target": "node155"
+},
+"edge154": {
+"@length": 0.020865,
+"@source": "node154",
+"@target": "node156"
+}
+},
+"node159": {
+"edge158": {
+"@length": 0.01407,
+"@source": "node159",
+"@target": "node160"
+},
+"edge169": {
+"@length": 0.036478,
+"@source": "node159",
+"@target": "node171"
+}
+},
+"node160": {
+"edge159": {
+"@length": 0.138737,
+"@source": "node160",
+"@target": "node161"
+},
+"edge164": {
+"@length": 0.092129,
+"@source": "node160",
+"@target": "node166"
+}
+},
+"node161": {
+"edge160": {
+"@length": 0.005924,
+"@source": "node161",
+"@target": "node162"
+},
+"edge163": {
+"@length": 0.006638,
+"@source": "node161",
+"@target": "node165"
+}
+},
+"node162": {
+"edge161": {
+"@length": 0.01599,
+"@source": "node162",
+"@target": "node163"
+},
+"edge162": {
+"@length": 0.001755,
+"@source": "node162",
+"@target": "node164"
+}
+},
+"node166": {
+"edge165": {
+"@length": 0.017599,
+"@source": "node166",
+"@target": "node167"
+},
+"edge168": {
+"@length": 0.020119,
+"@source": "node166",
+"@target": "node170"
+}
+},
+"node167": {
+"edge166": {
+"@length": 0.009296,
+"@source": "node167",
+"@target": "node168"
+},
+"edge167": {
+"@length": 0.006455,
+"@source": "node167",
+"@target": "node169"
+}
+},
+"node171": {
+"edge170": {
+"@length": 0.063373,
+"@source": "node171",
+"@target": "node172"
+},
+"edge177": {
+"@length": 0.047884,
+"@source": "node171",
+"@target": "node179"
+}
+},
+"node172": {
+"edge171": {
+"@length": 0.002465,
+"@source": "node172",
+"@target": "node173"
+},
+"edge176": {
+"@length": 0.011499,
+"@source": "node172",
+"@target": "node178"
+}
+},
+"node173": {
+"edge172": {
+"@length": 0.004561,
+"@source": "node173",
+"@target": "node174"
+},
+"edge175": {
+"@length": 0.00673,
+"@source": "node173",
+"@target": "node177"
+}
+},
+"node174": {
+"edge173": {
+"@length": 0.014163,
+"@source": "node174",
+"@target": "node175"
+},
+"edge174": {
+"@length": 0.063075,
+"@source": "node174",
+"@target": "node176"
+}
+},
+"node179": {
+"edge178": {
+"@length": 0.049588,
+"@source": "node179",
+"@target": "node180"
+},
+"edge179": {
+"@length": 0.032324,
+"@source": "node179",
+"@target": "node181"
+}
+},
+"node182": {
+"edge181": {
+"@length": 0.093289,
+"@source": "node182",
+"@target": "node183"
+},
+"edge196": {
+"@length": 0.078415,
+"@source": "node182",
+"@target": "node198"
+}
+},
+"node183": {
+"edge182": {
+"@length": 0.019184,
+"@source": "node183",
+"@target": "node184"
+},
+"edge195": {
+"@length": 0.052398,
+"@source": "node183",
+"@target": "node197"
+}
+},
+"node184": {
+"edge183": {
+"@length": 0.056892,
+"@source": "node184",
+"@target": "node185"
+},
+"edge194": {
+"@length": 0.027971,
+"@source": "node184",
+"@target": "node196"
+}
+},
+"node185": {
+"edge184": {
+"@length": 0.0251,
+"@source": "node185",
+"@target": "node186"
+},
+"edge191": {
+"@length": 0.007492,
+"@source": "node185",
+"@target": "node193"
+}
+},
+"node186": {
+"edge185": {
+"@length": 0.000537,
+"@source": "node186",
+"@target": "node187"
+},
+"edge190": {
+"@length": 0.002304,
+"@source": "node186",
+"@target": "node192"
+}
+},
+"node187": {
+"edge186": {
+"@length": 0.000804,
+"@source": "node187",
+"@target": "node188"
+},
+"edge189": {
+"@length": 0.004839,
+"@source": "node187",
+"@target": "node191"
+}
+},
+"node188": {
+"edge187": {
+"@length": 0.001855,
+"@source": "node188",
+"@target": "node189"
+},
+"edge188": {
+"@length": 0.002635,
+"@source": "node188",
+"@target": "node190"
+}
+},
+"node193": {
+"edge192": {
+"@length": 0.025129,
+"@source": "node193",
+"@target": "node194"
+},
+"edge193": {
+"@length": 0.035428,
+"@source": "node193",
+"@target": "node195"
+}
+},
+"node198": {
+"edge197": {
+"@length": 0.001216,
+"@source": "node198",
+"@target": "node199"
+},
+"edge200": {
+"@length": 0.006754,
+"@source": "node198",
+"@target": "node202"
+}
+},
+"node199": {
+"edge198": {
+"@length": 0.005765,
+"@source": "node199",
+"@target": "node200"
+},
+"edge199": {
+"@length": 0.006427,
+"@source": "node199",
+"@target": "node201"
+}
+},
+"node203": {
+"edge202": {
+"@length": 0.042546,
+"@source": "node203",
+"@target": "node204"
+},
+"edge223": {
+"@length": 0.054399,
+"@source": "node203",
+"@target": "node225"
+}
+},
+"node204": {
+"edge203": {
+"@length": 0.066183,
+"@source": "node204",
+"@target": "node205"
+},
+"edge214": {
+"@length": 0.019832,
+"@source": "node204",
+"@target": "node216"
+}
+},
+"node205": {
+"edge204": {
+"@length": 0.003275,
+"@source": "node205",
+"@target": "node206"
+},
+"edge211": {
+"@length": 0.002834,
+"@source": "node205",
+"@target": "node213"
+}
+},
+"node206": {
+"edge205": {
+"@length": 0.000749,
+"@source": "node206",
+"@target": "node207"
+},
+"edge208": {
+"@length": 0.000764,
+"@source": "node206",
+"@target": "node210"
+}
+},
+"node207": {
+"edge206": {
+"@length": 0.003274,
+"@source": "node207",
+"@target": "node208"
+},
+"edge207": {
+"@length": 0.005142,
+"@source": "node207",
+"@target": "node209"
+}
+},
+"node210": {
+"edge209": {
+"@length": 0.002357,
+"@source": "node210",
+"@target": "node211"
+},
+"edge210": {
+"@length": 0.00241,
+"@source": "node210",
+"@target": "node212"
+}
+},
+"node213": {
+"edge212": {
+"@length": 0.004556,
+"@source": "node213",
+"@target": "node214"
+},
+"edge213": {
+"@length": 0.003236,
+"@source": "node213",
+"@target": "node215"
+}
+},
+"node216": {
+"edge215": {
+"@length": 0.068735,
+"@source": "node216",
+"@target": "node217"
+},
+"edge222": {
+"@length": 0.118539,
+"@source": "node216",
+"@target": "node224"
+}
+},
+"node217": {
+"edge216": {
+"@length": 0.194188,
+"@source": "node217",
+"@target": "node218"
+},
+"edge221": {
+"@length": 0.132455,
+"@source": "node217",
+"@target": "node223"
+}
+},
+"node218": {
+"edge217": {
+"@length": 0.000618,
+"@source": "node218",
+"@target": "node219"
+},
+"edge220": {
+"@length": 0.001629,
+"@source": "node218",
+"@target": "node222"
+}
+},
+"node219": {
+"edge218": {
+"@length": 0.001989,
+"@source": "node219",
+"@target": "node220"
+},
+"edge219": {
+"@length": 0.002884,
+"@source": "node219",
+"@target": "node221"
+}
+},
+"node225": {
+"edge224": {
+"@length": 0.022439,
+"@source": "node225",
+"@target": "node226"
+},
+"edge231": {
+"@length": 0.02906,
+"@source": "node225",
+"@target": "node233"
+}
+},
+"node226": {
+"edge225": {
+"@length": 0.000544,
+"@source": "node226",
+"@target": "node227"
+},
+"edge228": {
+"@length": 0.000895,
+"@source": "node226",
+"@target": "node230"
+}
+},
+"node227": {
+"edge226": {
+"@length": 0.003715,
+"@source": "node227",
+"@target": "node228"
+},
+"edge227": {
+"@length": 0.003451,
+"@source": "node227",
+"@target": "node229"
+}
+},
+"node230": {
+"edge229": {
+"@length": 0.003054,
+"@source": "node230",
+"@target": "node231"
+},
+"edge230": {
+"@length": 0.00205,
+"@source": "node230",
+"@target": "node232"
+}
+},
+"node233": {
+"edge232": {
+"@length": 0.004087,
+"@source": "node233",
+"@target": "node234"
+},
+"edge233": {
+"@length": 0.019705,
+"@source": "node233",
+"@target": "node235"
+}
+},
+"node236": {
+"edge235": {
+"@length": 0.032995,
+"@source": "node236",
+"@target": "node237"
+},
+"edge244": {
+"@length": 0.486726,
+"@source": "node236",
+"@target": "node246"
+}
+},
+"node237": {
+"edge236": {
+"@length": 0.048579,
+"@source": "node237",
+"@target": "node238"
+},
+"edge241": {
+"@length": 0.091701,
+"@source": "node237",
+"@target": "node243"
+}
+},
+"node238": {
+"edge237": {
+"@length": 0.188605,
+"@source": "node238",
+"@target": "node239"
+},
+"edge240": {
+"@length": 0.213144,
+"@source": "node238",
+"@target": "node242"
+}
+},
+"node239": {
+"edge238": {
+"@length": 0.167276,
+"@source": "node239",
+"@target": "node240"
+},
+"edge239": {
+"@length": 0.251609,
+"@source": "node239",
+"@target": "node241"
+}
+},
+"node243": {
+"edge242": {
+"@length": 0.236625,
+"@source": "node243",
+"@target": "node244"
+},
+"edge243": {
+"@length": 0.361291,
+"@source": "node243",
+"@target": "node245"
+}
+}
+},
+"nodeById": {
+"node124": {
+"@root": true
+},
+"node125": {},
+"node126": {},
+"node127": {},
+"node128": {},
+"node129": {},
+"node130": {},
+"node131": {},
+"node132": {},
+"node133": {},
+"node134": {
+"@otu": "otu1"
+},
+"node135": {
+"@otu": "otu2"
+},
+"node136": {
+"@otu": "otu3"
+},
+"node137": {
+"@otu": "otu4"
+},
+"node138": {},
+"node139": {
+"@otu": "otu5"
+},
+"node140": {
+"@otu": "otu6"
+},
+"node141": {},
+"node142": {},
+"node143": {
+"@otu": "otu7"
+},
+"node144": {
+"@otu": "otu8"
+},
+"node145": {
+"@otu": "otu9"
+},
+"node146": {},
+"node147": {},
+"node148": {},
+"node149": {},
+"node150": {},
+"node151": {
+"@otu": "otu10"
+},
+"node152": {
+"@otu": "otu11"
+},
+"node153": {
+"@otu": "otu12"
+},
+"node154": {},
+"node155": {
+"@otu": "otu13"
+},
+"node156": {
+"@otu": "otu14"
+},
+"node157": {
+"@otu": "otu15"
+},
+"node158": {
+"@otu": "otu16"
+},
+"node159": {},
+"node160": {},
+"node161": {},
+"node162": {},
+"node163": {
+"@otu": "otu17"
+},
+"node164": {
+"@otu": "otu18"
+},
+"node165": {
+"@otu": "otu19"
+},
+"node166": {},
+"node167": {},
+"node168": {
+"@otu": "otu20"
+},
+"node169": {
+"@otu": "otu21"
+},
+"node170": {
+"@otu": "otu22"
+},
+"node171": {},
+"node172": {},
+"node173": {},
+"node174": {},
+"node175": {
+"@otu": "otu23"
+},
+"node176": {
+"@otu": "otu24"
+},
+"node177": {
+"@otu": "otu25"
+},
+"node178": {
+"@otu": "otu26"
+},
+"node179": {},
+"node180": {
+"@otu": "otu27"
+},
+"node181": {
+"@otu": "otu28"
+},
+"node182": {},
+"node183": {},
+"node184": {},
+"node185": {},
+"node186": {},
+"node187": {},
+"node188": {},
+"node189": {
+"@otu": "otu29"
+},
+"node190": {
+"@otu": "otu30"
+},
+"node191": {
+"@otu": "otu31"
+},
+"node192": {
+"@otu": "otu32"
+},
+"node193": {},
+"node194": {
+"@otu": "otu33"
+},
+"node195": {
+"@otu": "otu34"
+},
+"node196": {
+"@otu": "otu35"
+},
+"node197": {
+"@otu": "otu36"
+},
+"node198": {},
+"node199": {},
+"node200": {
+"@otu": "otu37"
+},
+"node201": {
+"@otu": "otu38"
+},
+"node202": {
+"@otu": "otu39"
+},
+"node203": {},
+"node204": {},
+"node205": {},
+"node206": {},
+"node207": {},
+"node208": {
+"@otu": "otu40"
+},
+"node209": {
+"@otu": "otu41"
+},
+"node210": {},
+"node211": {
+"@otu": "otu42"
+},
+"node212": {
+"@otu": "otu43"
+},
+"node213": {},
+"node214": {
+"@otu": "otu44"
+},
+"node215": {
+"@otu": "otu45"
+},
+"node216": {},
+"node217": {},
+"node218": {},
+"node219": {},
+"node220": {
+"@otu": "otu46"
+},
+"node221": {
+"@otu": "otu47"
+},
+"node222": {
+"@otu": "otu48"
+},
+"node223": {
+"@otu": "otu49"
+},
+"node224": {
+"@otu": "otu50"
+},
+"node225": {},
+"node226": {},
+"node227": {},
+"node228": {
+"@otu": "otu51"
+},
+"node229": {
+"@otu": "otu52"
+},
+"node230": {},
+"node231": {
+"@otu": "otu53"
+},
+"node232": {
+"@otu": "otu54"
+},
+"node233": {},
+"node234": {
+"@otu": "otu55"
+},
+"node235": {
+"@otu": "otu56"
+},
+"node236": {},
+"node237": {},
+"node238": {},
+"node239": {},
+"node240": {
+"@otu": "otu57"
+},
+"node241": {
+"@otu": "otu58"
+},
+"node242": {
+"@otu": "otu59"
+},
+"node243": {},
+"node244": {
+"@otu": "otu60"
+},
+"node245": {
+"@otu": "otu61"
+},
+"node246": {
+"@otu": "otu62"
+}
+}
+},
+"tree5": {
+"@label": "Psilocybe_top_100_mafft_mega_timetree.nwk (tree5)",
+"@xsi:type": "nex:FloatTree",
+"^ot:branchLengthDescription": "",
+"^ot:branchLengthMode": "ot:time",
+"^ot:branchLengthTimeUnit": "Myr",
+"^ot:curatedType": "Maximum likelihood ",
+"^ot:inGroupClade": "node570",
+"^ot:nodeLabelMode": "",
+"^ot:nodeLabelTimeUnit": "",
+"^ot:outGroupEdge": "",
+"^ot:reasonsToExcludeFromSynthesis": [
+{
+"$": "RelTime chronogram based on 100-gene subset for DateLife / Chronosynth tools"
+}
+],
+"^ot:rootNodeId": "node568",
+"^ot:specifiedRoot": "node568",
+"^ot:tag": [],
+"^ot:unrootedTree": false,
+"edgeBySourceId": {
+"node568": {
+"edge564": {
+"@length": 3.187216,
+"@source": "node568",
+"@target": "node569"
+},
+"edge677": {
+"@length": 3.287516,
+"@source": "node568",
+"@target": "node682"
+}
+},
+"node569": {
+"edge565": {
+"@length": 11.178955,
+"@source": "node569",
+"@target": "node570"
+},
+"edge676": {
+"@length": 67.61234,
+"@source": "node569",
+"@target": "node681"
+}
+},
+"node570": {
+"edge566": {
+"@length": 11.959429,
+"@source": "node570",
+"@target": "node571"
+},
+"edge643": {
+"@length": 22.138542,
+"@source": "node570",
+"@target": "node648"
+}
+},
+"node571": {
+"edge567": {
+"@length": 7.310715,
+"@source": "node571",
+"@target": "node572"
+},
+"edge588": {
+"@length": 16.292203,
+"@source": "node571",
+"@target": "node593"
+}
+},
+"node572": {
+"edge568": {
+"@length": 17.685535,
+"@source": "node572",
+"@target": "node573"
+},
+"edge583": {
+"@length": 34.007676,
+"@source": "node572",
+"@target": "node588"
+}
+},
+"node573": {
+"edge569": {
+"@length": 19.477705,
+"@source": "node573",
+"@target": "node574"
+},
+"edge570": {
+"@length": 5.193276,
+"@source": "node573",
+"@target": "node575"
+}
+},
+"node575": {
+"edge571": {
+"@length": 14.284429,
+"@source": "node575",
+"@target": "node576"
+},
+"edge572": {
+"@length": 7.550809,
+"@source": "node575",
+"@target": "node577"
+}
+},
+"node577": {
+"edge573": {
+"@length": 0.816792,
+"@source": "node577",
+"@target": "node578"
+},
+"edge576": {
+"@length": 6.220996,
+"@source": "node577",
+"@target": "node581"
+}
+},
+"node578": {
+"edge574": {
+"@length": 5.916828,
+"@source": "node578",
+"@target": "node579"
+},
+"edge575": {
+"@length": 5.916828,
+"@source": "node578",
+"@target": "node580"
+}
+},
+"node581": {
+"edge577": {
+"@length": 0.512625,
+"@source": "node581",
+"@target": "node582"
+},
+"edge578": {
+"@length": 0.192396,
+"@source": "node581",
+"@target": "node583"
+}
+},
+"node583": {
+"edge579": {
+"@length": 0.320229,
+"@source": "node583",
+"@target": "node584"
+},
+"edge580": {
+"@length": 0.260637,
+"@source": "node583",
+"@target": "node585"
+}
+},
+"node585": {
+"edge581": {
+"@length": 0.059592,
+"@source": "node585",
+"@target": "node586"
+},
+"edge582": {
+"@length": 0.059592,
+"@source": "node585",
+"@target": "node587"
+}
+},
+"node588": {
+"edge584": {
+"@length": 3.155564,
+"@source": "node588",
+"@target": "node589"
+},
+"edge585": {
+"@length": 1.687659,
+"@source": "node588",
+"@target": "node590"
+}
+},
+"node590": {
+"edge586": {
+"@length": 1.467905,
+"@source": "node590",
+"@target": "node591"
+},
+"edge587": {
+"@length": 1.467905,
+"@source": "node590",
+"@target": "node592"
+}
+},
+"node593": {
+"edge589": {
+"@length": 2.523205,
+"@source": "node593",
+"@target": "node594"
+},
+"edge620": {
+"@length": 3.279117,
+"@source": "node593",
+"@target": "node625"
+}
+},
+"node594": {
+"edge590": {
+"@length": 17.98469,
+"@source": "node594",
+"@target": "node595"
+},
+"edge607": {
+"@length": 11.599777,
+"@source": "node594",
+"@target": "node612"
+}
+},
+"node595": {
+"edge591": {
+"@length": 0.900255,
+"@source": "node595",
+"@target": "node596"
+},
+"edge596": {
+"@length": 0.215713,
+"@source": "node595",
+"@target": "node601"
+}
+},
+"node596": {
+"edge592": {
+"@length": 6.773602,
+"@source": "node596",
+"@target": "node597"
+},
+"edge593": {
+"@length": 4.57757,
+"@source": "node596",
+"@target": "node598"
+}
+},
+"node598": {
+"edge594": {
+"@length": 2.196032,
+"@source": "node598",
+"@target": "node599"
+},
+"edge595": {
+"@length": 2.196032,
+"@source": "node598",
+"@target": "node600"
+}
+},
+"node601": {
+"edge597": {
+"@length": 3.661149,
+"@source": "node601",
+"@target": "node602"
+},
+"edge604": {
+"@length": 5.270266,
+"@source": "node601",
+"@target": "node609"
+}
+},
+"node602": {
+"edge598": {
+"@length": 1.456605,
+"@source": "node602",
+"@target": "node603"
+},
+"edge603": {
+"@length": 3.796995,
+"@source": "node602",
+"@target": "node608"
+}
+},
+"node603": {
+"edge599": {
+"@length": 0.905321,
+"@source": "node603",
+"@target": "node604"
+},
+"edge602": {
+"@length": 2.34039,
+"@source": "node603",
+"@target": "node607"
+}
+},
+"node604": {
+"edge600": {
+"@length": 1.435069,
+"@source": "node604",
+"@target": "node605"
+},
+"edge601": {
+"@length": 1.435069,
+"@source": "node604",
+"@target": "node606"
+}
+},
+"node609": {
+"edge605": {
+"@length": 2.187878,
+"@source": "node609",
+"@target": "node610"
+},
+"edge606": {
+"@length": 2.187878,
+"@source": "node609",
+"@target": "node611"
+}
+},
+"node612": {
+"edge608": {
+"@length": 7.281001,
+"@source": "node612",
+"@target": "node613"
+},
+"edge619": {
+"@length": 14.05877,
+"@source": "node612",
+"@target": "node624"
+}
+},
+"node613": {
+"edge609": {
+"@length": 1.273884,
+"@source": "node613",
+"@target": "node614"
+},
+"edge618": {
+"@length": 6.777769,
+"@source": "node613",
+"@target": "node623"
+}
+},
+"node614": {
+"edge610": {
+"@length": 4.806935,
+"@source": "node614",
+"@target": "node615"
+},
+"edge615": {
+"@length": 1.916619,
+"@source": "node614",
+"@target": "node620"
+}
+},
+"node615": {
+"edge611": {
+"@length": 0.439314,
+"@source": "node615",
+"@target": "node616"
+},
+"edge614": {
+"@length": 0.69695,
+"@source": "node615",
+"@target": "node619"
+}
+},
+"node616": {
+"edge612": {
+"@length": 0.257636,
+"@source": "node616",
+"@target": "node617"
+},
+"edge613": {
+"@length": 0.257636,
+"@source": "node616",
+"@target": "node618"
+}
+},
+"node620": {
+"edge616": {
+"@length": 3.587266,
+"@source": "node620",
+"@target": "node621"
+},
+"edge617": {
+"@length": 3.587266,
+"@source": "node620",
+"@target": "node622"
+}
+},
+"node625": {
+"edge621": {
+"@length": 7.637317,
+"@source": "node625",
+"@target": "node626"
+},
+"edge632": {
+"@length": 0.208896,
+"@source": "node625",
+"@target": "node637"
+}
+},
+"node626": {
+"edge622": {
+"@length": 10.472019,
+"@source": "node626",
+"@target": "node627"
+},
+"edge625": {
+"@length": 15.108878,
+"@source": "node626",
+"@target": "node630"
+}
+},
+"node627": {
+"edge623": {
+"@length": 6.7933,
+"@source": "node627",
+"@target": "node628"
+},
+"edge624": {
+"@length": 6.7933,
+"@source": "node627",
+"@target": "node629"
+}
+},
+"node630": {
+"edge626": {
+"@length": 2.156441,
+"@source": "node630",
+"@target": "node631"
+},
+"edge627": {
+"@length": 1.231064,
+"@source": "node630",
+"@target": "node632"
+}
+},
+"node632": {
+"edge628": {
+"@length": 0.063066,
+"@source": "node632",
+"@target": "node633"
+},
+"edge631": {
+"@length": 0.925377,
+"@source": "node632",
+"@target": "node636"
+}
+},
+"node633": {
+"edge629": {
+"@length": 0.86231,
+"@source": "node633",
+"@target": "node634"
+},
+"edge630": {
+"@length": 0.86231,
+"@source": "node633",
+"@target": "node635"
+}
+},
+"node637": {
+"edge633": {
+"@length": 19.564946,
+"@source": "node637",
+"@target": "node638"
+},
+"edge638": {
+"@length": 22.809144,
+"@source": "node637",
+"@target": "node643"
+}
+},
+"node638": {
+"edge634": {
+"@length": 5.128793,
+"@source": "node638",
+"@target": "node639"
+},
+"edge635": {
+"@length": 3.870265,
+"@source": "node638",
+"@target": "node640"
+}
+},
+"node640": {
+"edge636": {
+"@length": 1.258529,
+"@source": "node640",
+"@target": "node641"
+},
+"edge637": {
+"@length": 1.258529,
+"@source": "node640",
+"@target": "node642"
+}
+},
+"node643": {
+"edge639": {
+"@length": 1.884595,
+"@source": "node643",
+"@target": "node644"
+},
+"edge640": {
+"@length": 1.717289,
+"@source": "node643",
+"@target": "node645"
+}
+},
+"node645": {
+"edge641": {
+"@length": 0.167306,
+"@source": "node645",
+"@target": "node646"
+},
+"edge642": {
+"@length": 0.167306,
+"@source": "node645",
+"@target": "node647"
+}
+},
+"node648": {
+"edge644": {
+"@length": 24.013446,
+"@source": "node648",
+"@target": "node649"
+},
+"edge655": {
+"@length": 0.315395,
+"@source": "node648",
+"@target": "node660"
+}
+},
+"node649": {
+"edge645": {
+"@length": 9.700123,
+"@source": "node649",
+"@target": "node650"
+},
+"edge648": {
+"@length": 8.909637,
+"@source": "node649",
+"@target": "node653"
+}
+},
+"node650": {
+"edge646": {
+"@length": 0.581273,
+"@source": "node650",
+"@target": "node651"
+},
+"edge647": {
+"@length": 0.581273,
+"@source": "node650",
+"@target": "node652"
+}
+},
+"node653": {
+"edge649": {
+"@length": 0.248284,
+"@source": "node653",
+"@target": "node654"
+},
+"edge654": {
+"@length": 1.371759,
+"@source": "node653",
+"@target": "node659"
+}
+},
+"node654": {
+"edge650": {
+"@length": 1.123475,
+"@source": "node654",
+"@target": "node655"
+},
+"edge651": {
+"@length": 1.037366,
+"@source": "node654",
+"@target": "node656"
+}
+},
+"node656": {
+"edge652": {
+"@length": 0.086109,
+"@source": "node656",
+"@target": "node657"
+},
+"edge653": {
+"@length": 0.086109,
+"@source": "node656",
+"@target": "node658"
+}
+},
+"node660": {
+"edge656": {
+"@length": 31.947588,
+"@source": "node660",
+"@target": "node661"
+},
+"edge667": {
+"@length": 8.096978,
+"@source": "node660",
+"@target": "node672"
+}
+},
+"node661": {
+"edge657": {
+"@length": 0.71655,
+"@source": "node661",
+"@target": "node662"
+},
+"edge664": {
+"@length": 1.159722,
+"@source": "node661",
+"@target": "node669"
+}
+},
+"node662": {
+"edge658": {
+"@length": 0.635862,
+"@source": "node662",
+"@target": "node663"
+},
+"edge663": {
+"@length": 1.315309,
+"@source": "node662",
+"@target": "node668"
+}
+},
+"node663": {
+"edge659": {
+"@length": 0.679447,
+"@source": "node663",
+"@target": "node664"
+},
+"edge660": {
+"@length": 0.133863,
+"@source": "node663",
+"@target": "node665"
+}
+},
+"node665": {
+"edge661": {
+"@length": 0.545584,
+"@source": "node665",
+"@target": "node666"
+},
+"edge662": {
+"@length": 0.545584,
+"@source": "node665",
+"@target": "node667"
+}
+},
+"node669": {
+"edge665": {
+"@length": 0.872138,
+"@source": "node669",
+"@target": "node670"
+},
+"edge666": {
+"@length": 0.872138,
+"@source": "node669",
+"@target": "node671"
+}
+},
+"node672": {
+"edge668": {
+"@length": 25.882469,
+"@source": "node672",
+"@target": "node673"
+},
+"edge669": {
+"@length": 3.438286,
+"@source": "node672",
+"@target": "node674"
+}
+},
+"node674": {
+"edge670": {
+"@length": 22.444183,
+"@source": "node674",
+"@target": "node675"
+},
+"edge671": {
+"@length": 22.090182,
+"@source": "node674",
+"@target": "node676"
+}
+},
+"node676": {
+"edge672": {
+"@length": 0.354001,
+"@source": "node676",
+"@target": "node677"
+},
+"edge673": {
+"@length": 0.149107,
+"@source": "node676",
+"@target": "node678"
+}
+},
+"node678": {
+"edge674": {
+"@length": 0.204894,
+"@source": "node678",
+"@target": "node679"
+},
+"edge675": {
+"@length": 0.204894,
+"@source": "node678",
+"@target": "node680"
+}
+},
+"node682": {
+"edge678": {
+"@length": 13.51204,
+"@source": "node682",
+"@target": "node683"
+},
+"edge681": {
+"@length": 67.51204,
+"@source": "node682",
+"@target": "node686"
+}
+},
+"node683": {
+"edge679": {
+"@length": 54,
+"@source": "node683",
+"@target": "node684"
+},
+"edge680": {
+"@length": 54,
+"@source": "node683",
+"@target": "node685"
+}
+}
+},
+"nodeById": {
+"node568": {
+"@root": true
+},
+"node569": {},
+"node570": {},
+"node571": {},
+"node572": {},
+"node573": {},
+"node574": {
+"@otu": "otu36"
+},
+"node575": {},
+"node576": {
+"@otu": "otu35"
+},
+"node577": {},
+"node578": {},
+"node579": {
+"@otu": "otu34"
+},
+"node580": {
+"@otu": "otu33"
+},
+"node581": {},
+"node582": {
+"@otu": "otu32"
+},
+"node583": {},
+"node584": {
+"@otu": "otu183"
+},
+"node585": {},
+"node586": {
+"@otu": "otu30"
+},
+"node587": {
+"@otu": "otu29"
+},
+"node588": {},
+"node589": {
+"@otu": "otu38"
+},
+"node590": {},
+"node591": {
+"@otu": "otu39"
+},
+"node592": {
+"@otu": "otu37"
+},
+"node593": {},
+"node594": {},
+"node595": {},
+"node596": {},
+"node597": {
+"@otu": "otu9"
+},
+"node598": {},
+"node599": {
+"@otu": "otu8"
+},
+"node600": {
+"@otu": "otu7"
+},
+"node601": {},
+"node602": {},
+"node603": {},
+"node604": {},
+"node605": {
+"@otu": "otu1"
+},
+"node606": {
+"@otu": "otu2"
+},
+"node607": {
+"@otu": "otu3"
+},
+"node608": {
+"@otu": "otu4"
+},
+"node609": {},
+"node610": {
+"@otu": "otu6"
+},
+"node611": {
+"@otu": "otu169"
+},
+"node612": {},
+"node613": {},
+"node614": {},
+"node615": {},
+"node616": {},
+"node617": {
+"@otu": "otu12"
+},
+"node618": {
+"@otu": "otu308"
+},
+"node619": {
+"@otu": "otu10"
+},
+"node620": {},
+"node621": {
+"@otu": "otu165"
+},
+"node622": {
+"@otu": "otu13"
+},
+"node623": {
+"@otu": "otu15"
+},
+"node624": {
+"@otu": "otu16"
+},
+"node625": {},
+"node626": {},
+"node627": {},
+"node628": {
+"@otu": "otu28"
+},
+"node629": {
+"@otu": "otu27"
+},
+"node630": {},
+"node631": {
+"@otu": "otu26"
+},
+"node632": {},
+"node633": {},
+"node634": {
+"@otu": "otu23"
+},
+"node635": {
+"@otu": "otu158"
+},
+"node636": {
+"@otu": "otu25"
+},
+"node637": {},
+"node638": {},
+"node639": {
+"@otu": "otu22"
+},
+"node640": {},
+"node641": {
+"@otu": "otu21"
+},
+"node642": {
+"@otu": "otu20"
+},
+"node643": {},
+"node644": {
+"@otu": "otu19"
+},
+"node645": {},
+"node646": {
+"@otu": "otu18"
+},
+"node647": {
+"@otu": "otu17"
+},
+"node648": {},
+"node649": {},
+"node650": {},
+"node651": {
+"@otu": "otu194"
+},
+"node652": {
+"@otu": "otu55"
+},
+"node653": {},
+"node654": {},
+"node655": {
+"@otu": "otu52"
+},
+"node656": {},
+"node657": {
+"@otu": "otu54"
+},
+"node658": {
+"@otu": "otu53"
+},
+"node659": {
+"@otu": "otu51"
+},
+"node660": {},
+"node661": {},
+"node662": {},
+"node663": {},
+"node664": {
+"@otu": "otu43"
+},
+"node665": {},
+"node666": {
+"@otu": "otu200"
+},
+"node667": {
+"@otu": "otu40"
+},
+"node668": {
+"@otu": "otu41"
+},
+"node669": {},
+"node670": {
+"@otu": "otu45"
+},
+"node671": {
+"@otu": "otu337"
+},
+"node672": {},
+"node673": {
+"@otu": "otu338"
+},
+"node674": {},
+"node675": {
+"@otu": "otu49"
+},
+"node676": {},
+"node677": {
+"@otu": "otu48"
+},
+"node678": {},
+"node679": {
+"@otu": "otu47"
+},
+"node680": {
+"@otu": "otu46"
+},
+"node681": {
+"@otu": "otu62"
+},
+"node682": {},
+"node683": {},
+"node684": {
+"@otu": "otu57"
+},
+"node685": {
+"@otu": "otu58"
+},
+"node686": {
+"@otu": "otu59"
+}
+}
+}
+}
 }
 }
 }
