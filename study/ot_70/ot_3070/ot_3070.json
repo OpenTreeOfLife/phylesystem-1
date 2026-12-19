@@ -59,16 +59,122 @@
 }
 ]
 }
+},
+{
+"@description": "Web-based interface for submitting, editing, and reviewing studies in the Open Tree of Life project.",
+"@id": "opentree-curation-webapp",
+"@name": "OpenTree curation webapp",
+"@url": "https://github.com/OpenTreeOfLife/opentree",
+"@version": "0.0.0"
 }
 ]
 },
 "^ot:annotationEvents": {
-"annotation": []
+"annotation": [
+{
+"@dateCreated": "2026-12-19T08:28:10.097Z",
+"@description": "Aids for mapping study OTUs to OTT taxa",
+"@id": "otu-mapping-hints",
+"@passedChecks": true,
+"@preserve": true,
+"@wasAssociatedWithAgentId": "opentree-curation-webapp",
+"message": [
+{
+"@code": "OTU_MAPPING_HINTS",
+"@humanMessageType": "NONE",
+"@severity": "INFO",
+"data": {
+"autoAcceptExactMatches": true,
+"searchContext": {
+"$": "Basidiomycetes"
 },
-"^ot:curatorName": "Culi T",
+"substitutions": {
+"substitution": [
+{
+"@active": false,
+"@valid": true,
+"new": {
+"$": ""
+},
+"old": {
+"$": ""
+}
+}
+]
+},
+"useFuzzyMatching": false
+},
+"refersTo": {
+"@top": {
+"$": "meta"
+}
+}
+}
+]
+},
+{
+"@dateCreated": "2026-12-19T08:28:10.097Z",
+"@description": "Describes external namesets merged into this study",
+"@id": "merged-namesets-metadata",
+"@passedChecks": true,
+"@preserve": true,
+"@wasAssociatedWithAgentId": "opentree-curation-webapp",
+"message": [
+{
+"@code": "MERGED_NAMESET_INFO",
+"@humanMessageType": "NONE",
+"@severity": "INFO",
+"data": {
+"namesets": {
+"nameset": []
+}
+},
+"refersTo": {
+"@top": {
+"$": "meta"
+}
+}
+}
+]
+},
+{
+"@dateCreated": "2026-12-19T08:28:10.097Z",
+"@description": "Describes supporting data files for this study",
+"@id": "supporting-files-metadata",
+"@passedChecks": true,
+"@preserve": true,
+"@wasAssociatedWithAgentId": "opentree-curation-webapp",
+"message": [
+{
+"@code": "SUPPORTING_FILE_INFO",
+"@humanMessageType": "NONE",
+"@severity": "INFO",
+"data": {
+"@movedToPermanentArchive": false,
+"files": {
+"file": []
+}
+},
+"refersTo": {
+"@top": {
+"$": "meta"
+}
+}
+}
+]
+}
+]
+},
+"^ot:candidateTreeForSynthesis": [],
+"^ot:comment": "",
+"^ot:curatorName": [
+"Culi T"
+],
 "^ot:dataDeposit": {
 "@href": "http://purl.org/phylo/treebase/phylows/study/TB2:S14204"
 },
+"^ot:focalClade": 221808,
+"^ot:focalCladeOTTTaxonName": "Psilocybe",
 "^ot:otusElementOrder": [
 "Tls56777"
 ],
@@ -78,6 +184,7 @@
 },
 "^ot:studyPublicationReference": "Ramirez-cruz V., Guzman G., Villalobos-arambula A., Rodriguez-contreras A., Matheny P.B., Sanchez-garcia M., & Guzman-davalos L. 2013. Phylogenetic inference and trait evolution of the psychedelic mushroom genus Psilocybe sensu lato (Agaricales). Botany, 91: 573-591.",
 "^ot:studyYear": 2013,
+"^ot:tag": [],
 "^ot:taxonLinkPrefixes": {
 "@ubio": "http://www.ubio.org/authority/metadata.php?lsid=urn:lsid:ubio.org:namebank:",
 "@uniprot": "http://purl.uniprot.org/taxonomy/"
@@ -99,20 +206,34 @@
 "^skos:historyNote": "Mapped from TreeBASE schema using org.cipres.treebase.domain.nexus.nexml.NexmlDocumentWriter@163b0f8 $Rev$",
 "^tb:identifier.study": "14204",
 "^tb:title.study": "Phylogenetic inference and trait evolution of the psychedelic mushroom genus Psilocybe sensu lato (Agaricales)",
+"highestMintedElementIDs": {
+"agent": 0,
+"annotation": 0,
+"edge": 7547,
+"message": 0,
+"node": 0,
+"otu": 0,
+"otus": 0,
+"tree": 0,
+"trees": 0
+},
 "otusById": {
 "Tls56777": {
 "@label": "Untitled Block of Taxa",
 "^skos:historyNote": "Mapped from TreeBASE schema using org.cipres.treebase.domain.nexus.nexml.NexmlOTUWriter@7a4e9a77 $Rev$",
 "otuById": {
 "Tl2686434": {
-"^ot:originalLabel": "Psilocybe subaerugionsa 469"
+"^ot:originalLabel": "Psilocybe subaerugionsa 469",
+"^ot:ottId": 769032,
+"^ot:ottTaxonName": "Psilocybe subaeruginosa"
 },
 "Tl2686435": {
 "^ot:originalLabel": "Deconica sp. 367"
 },
 "Tl2686436": {
-"^ot:altLabel": "Psilocybe cubensis",
 "^ot:originalLabel": "Psilocybe cubensis 1624",
+"^ot:ottId": 194917,
+"^ot:ottTaxonName": "Psilocybe cubensis",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 169612,
 "@tb:identifier.taxonVariant": 243946,
@@ -121,8 +242,9 @@
 }
 },
 "Tl2686437": {
-"^ot:altLabel": "Psilocybe cubensis",
 "^ot:originalLabel": "Psilocybe cubensis 59",
+"^ot:ottId": 194917,
+"^ot:ottTaxonName": "Psilocybe cubensis",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 169612,
 "@tb:identifier.taxonVariant": 243946,
@@ -131,8 +253,9 @@
 }
 },
 "Tl2686438": {
-"^ot:altLabel": "Psilocybe cyanescens",
 "^ot:originalLabel": "Psilocybe cyanescens 113",
+"^ot:ottId": 700857,
+"^ot:ottTaxonName": "Psilocybe cyanescens",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 24189,
 "@tb:identifier.taxonVariant": 56550,
@@ -141,10 +264,14 @@
 }
 },
 "Tl2686439": {
-"^ot:originalLabel": "Tubaria serrulata"
+"^ot:originalLabel": "Tubaria serrulata",
+"^ot:ottId": 449160,
+"^ot:ottTaxonName": "Tubaria serrulata"
 },
 "Tl2686440": {
 "^ot:originalLabel": "Flammulaster muricata",
+"^ot:ottId": 1073199,
+"^ot:ottTaxonName": "Flammulaster muricatus",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 41037,
 "@tb:identifier.taxonVariant": 95452,
@@ -154,8 +281,9 @@
 "^skos:prefLabel": "Flammulaster muricatus"
 },
 "Tl2686441": {
-"^ot:altLabel": "Psilocybe hispanica",
 "^ot:originalLabel": "Psilocybe hispanica 92",
+"^ot:ottId": 4103590,
+"^ot:ottTaxonName": "Psilocybe hispanica",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 619495,
 "@tb:identifier.taxonVariant": 829522,
@@ -164,6 +292,8 @@
 },
 "Tl2686442": {
 "^ot:originalLabel": "Deconica inquilina",
+"^ot:ottId": 194915,
+"^ot:ottTaxonName": "Psilocybe inquilina",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 619497,
 "@tb:identifier.taxonVariant": 829524,
@@ -172,6 +302,8 @@
 },
 "Tl2686443": {
 "^ot:originalLabel": "Kuehneromyces rostratus",
+"^ot:ottId": 462734,
+"^ot:ottTaxonName": "Pholiota veris",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 41057,
 "@tb:identifier.taxonVariant": 95492,
@@ -180,8 +312,9 @@
 }
 },
 "Tl2686444": {
-"^ot:altLabel": "Psilocybe fagicola",
 "^ot:originalLabel": "Psilocybe fagicola 364",
+"^ot:ottId": 4103460,
+"^ot:ottTaxonName": "Psilocybe fagicola",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 619500,
 "@tb:identifier.taxonVariant": 829527,
@@ -190,6 +323,8 @@
 },
 "Tl2686445": {
 "^ot:originalLabel": "Hebeloma mesophaeum",
+"^ot:ottId": 197162,
+"^ot:ottTaxonName": "Hebeloma mesophaeum",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 13076,
 "@tb:identifier.taxonVariant": 30877,
@@ -198,16 +333,23 @@
 }
 },
 "Tl2686446": {
-"^ot:originalLabel": "Psilocybe neoxalapensis 324"
+"^ot:originalLabel": "Psilocybe neoxalapensis 324",
+"^ot:ottId": 5306324,
+"^ot:ottTaxonName": "Psilocybe neoxalapensis"
 },
 "Tl2686447": {
+"^ot:altLabel": "Alnicola escharoides",
 "^ot:originalLabel": "Alnicola scharoides"
 },
 "Tl2686448": {
-"^ot:originalLabel": "Psilocybe mescaleorensis 333"
+"^ot:originalLabel": "Psilocybe mescaleorensis 333",
+"^ot:ottId": 4103356,
+"^ot:ottTaxonName": "Psilocybe mescaleroensis"
 },
 "Tl2686449": {
 "^ot:originalLabel": "Gymnopilus penetrans",
+"^ot:ottId": 566260,
+"^ot:ottTaxonName": "Gymnopilus penetrans",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 12686,
 "@tb:identifier.taxonVariant": 30060,
@@ -216,8 +358,9 @@
 }
 },
 "Tl2686450": {
-"^ot:altLabel": "Psilocybe zapotecoantillarum",
 "^ot:originalLabel": "Psilocybe zapotecoantillarum 2",
+"^ot:ottId": 4103651,
+"^ot:ottTaxonName": "Psilocybe zapotecoantillarum",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 619491,
 "@tb:identifier.taxonVariant": 829518,
@@ -226,6 +369,8 @@
 },
 "Tl2686451": {
 "^ot:originalLabel": "Pholiota flammans",
+"^ot:ottId": 666156,
+"^ot:ottTaxonName": "Pholiota flammans",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 114263,
 "@tb:identifier.taxonVariant": 192542,
@@ -234,8 +379,9 @@
 }
 },
 "Tl2686452": {
-"^ot:altLabel": "Psilocybe pelliculosa",
 "^ot:originalLabel": "Psilocybe pelliculosa 467",
+"^ot:ottId": 61659,
+"^ot:ottTaxonName": "Psilocybe pelliculosa",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 185204,
 "@tb:identifier.taxonVariant": 257749,
@@ -244,8 +390,9 @@
 }
 },
 "Tl2686453": {
-"^ot:altLabel": "Psilocybe subaeruginosa",
 "^ot:originalLabel": "Psilocybe subaeruginosa 1068",
+"^ot:ottId": 769032,
+"^ot:ottTaxonName": "Psilocybe subaeruginosa",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 169624,
 "@tb:identifier.taxonVariant": 243957,
@@ -255,6 +402,8 @@
 },
 "Tl2686454": {
 "^ot:originalLabel": "Gymnopilus sapineus",
+"^ot:ottId": 949865,
+"^ot:ottTaxonName": "Gymnopilus sapineus",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 12688,
 "@tb:identifier.taxonVariant": 30064,
@@ -263,8 +412,9 @@
 }
 },
 "Tl2686455": {
-"^ot:altLabel": "Psilocybe stuntzii",
 "^ot:originalLabel": "Psilocybe stuntzii 468",
+"^ot:ottId": 751665,
+"^ot:ottTaxonName": "Psilocybe stuntzii",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 24192,
 "@tb:identifier.taxonVariant": 56555,
@@ -274,6 +424,8 @@
 },
 "Tl2686456": {
 "^ot:originalLabel": "Flammula alnicola",
+"^ot:ottId": 112255,
+"^ot:ottTaxonName": "Pholiota alnicola",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 41062,
 "@tb:identifier.taxonVariant": 95505,
@@ -282,8 +434,9 @@
 }
 },
 "Tl2686457": {
-"^ot:altLabel": "Deconica coprophila",
 "^ot:originalLabel": "Deconica coprophila 50",
+"^ot:ottId": 343467,
+"^ot:ottTaxonName": "Psilocybe coprophila",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 619494,
 "@tb:identifier.taxonVariant": 829521,
@@ -292,6 +445,8 @@
 },
 "Tl2686458": {
 "^ot:originalLabel": "Hypholoma fasciculare",
+"^ot:ottId": 600624,
+"^ot:ottTaxonName": "Hypholoma fasciculare",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 14070,
 "@tb:identifier.taxonVariant": 33162,
@@ -300,8 +455,9 @@
 }
 },
 "Tl2686459": {
-"^ot:altLabel": "Psilocybe samuiensis",
 "^ot:originalLabel": "Psilocybe samuiensis 470",
+"^ot:ottId": 201492,
+"^ot:ottTaxonName": "Psilocybe samuiensis",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 332877,
 "@tb:identifier.taxonVariant": 498614,
@@ -310,8 +466,9 @@
 }
 },
 "Tl2686460": {
-"^ot:altLabel": "Deconica argentina",
 "^ot:originalLabel": "Deconica argentina 15",
+"^ot:ottId": 4103666,
+"^ot:ottTaxonName": "Psilocybe argentina",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 619499,
 "@tb:identifier.taxonVariant": 829526,
@@ -319,8 +476,9 @@
 }
 },
 "Tl2686461": {
-"^ot:altLabel": "Psilocybe subcubensis",
 "^ot:originalLabel": "Psilocybe subcubensis 211",
+"^ot:ottId": 393537,
+"^ot:ottTaxonName": "Psilocybe subcubensis",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 203479,
 "@tb:identifier.taxonVariant": 450742,
@@ -333,6 +491,8 @@
 },
 "Tl2686463": {
 "^ot:originalLabel": "Simocybe serrulata",
+"^ot:ottId": 489165,
+"^ot:ottTaxonName": "Simocybe serrulata",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 41069,
 "@tb:identifier.taxonVariant": 95520,
@@ -344,11 +504,14 @@
 "^ot:originalLabel": "Simocybe sp PBM3031"
 },
 "Tl2686465": {
-"^ot:originalLabel": "Psilocybe thaiaerogineomaculan"
+"^ot:originalLabel": "Psilocybe thaiaerogineomaculan",
+"^ot:ottId": 5306295,
+"^ot:ottTaxonName": "Psilocybe thaiaerugineomaculans"
 },
 "Tl2686466": {
-"^ot:altLabel": "Psilocybe cyanescens",
 "^ot:originalLabel": "Psilocybe cyanescens 466",
+"^ot:ottId": 700857,
+"^ot:ottTaxonName": "Psilocybe cyanescens",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 24189,
 "@tb:identifier.taxonVariant": 56550,
@@ -357,19 +520,26 @@
 }
 },
 "Tl2686467": {
-"^ot:originalLabel": "Psilocybe thaizapoteca 440"
+"^ot:originalLabel": "Psilocybe thaizapoteca 440",
+"^ot:ottId": 5686204,
+"^ot:ottTaxonName": "Psilocybe thaizapoteca"
 },
 "Tl2686468": {
-"^ot:originalLabel": "Hebeloma olympianaum"
+"^ot:originalLabel": "Hebeloma olympianaum",
+"^ot:ottId": 982626,
+"^ot:ottTaxonName": "Hebeloma olympianum"
 },
 "Tl2686469": {
 "^ot:originalLabel": "Psilocybe sp. 315"
 },
 "Tl2686470": {
+"^ot:altLabel": "Deconica xeroderma",
 "^ot:originalLabel": "Deconica xeroderma 239"
 },
 "Tl2686471": {
 "^ot:originalLabel": "Pholiota squarrosa",
+"^ot:ottId": 771512,
+"^ot:ottTaxonName": "Pholiota squarrosa",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 21891,
 "@tb:identifier.taxonVariant": 50904,
@@ -379,6 +549,8 @@
 },
 "Tl2686472": {
 "^ot:originalLabel": "Phaeomarasmius curcuma",
+"^ot:ottId": 95890,
+"^ot:ottTaxonName": "Pholiota curcuma",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 21523,
 "@tb:identifier.taxonVariant": 50064,
@@ -387,8 +559,9 @@
 }
 },
 "Tl2686473": {
-"^ot:altLabel": "Psilocybe serbica",
 "^ot:originalLabel": "Psilocybe serbica 67",
+"^ot:ottId": 536777,
+"^ot:ottTaxonName": "Psilocybe serbica",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 619493,
 "@tb:identifier.taxonVariant": 829520,
@@ -397,6 +570,8 @@
 },
 "Tl2686474": {
 "^ot:originalLabel": "Hypholoma subviride",
+"^ot:ottId": 600624,
+"^ot:ottTaxonName": "Hypholoma fasciculare",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 14072,
 "@tb:identifier.taxonVariant": 33165,
@@ -405,8 +580,9 @@
 }
 },
 "Tl2686475": {
-"^ot:altLabel": "Psilocybe mexicana",
 "^ot:originalLabel": "Psilocybe mexicana 308",
+"^ot:ottId": 741898,
+"^ot:ottTaxonName": "Psilocybe mexicana",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 619498,
 "@tb:identifier.taxonVariant": 829525,
@@ -418,6 +594,8 @@
 },
 "Tl2686477": {
 "^ot:originalLabel": "Galerina marginata",
+"^ot:ottId": 666161,
+"^ot:ottTaxonName": "Galerina marginata",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 11684,
 "@tb:identifier.taxonVariant": 27824,
@@ -426,8 +604,9 @@
 }
 },
 "Tl2686478": {
-"^ot:altLabel": "Psilocybe zapotecorum",
 "^ot:originalLabel": "Psilocybe zapotecorum 317c",
+"^ot:ottId": 4103641,
+"^ot:ottTaxonName": "Psilocybe zapotecorum",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 619501,
 "@tb:identifier.taxonVariant": 829528,
@@ -436,6 +615,8 @@
 },
 "Tl2686479": {
 "^ot:originalLabel": "Stropharia coronilla",
+"^ot:ottId": 798043,
+"^ot:ottTaxonName": "Stropharia coronilla",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 28132,
 "@tb:identifier.taxonVariant": 65648,
@@ -450,13 +631,18 @@
 "^ot:originalLabel": "Deconica sp. 1581"
 },
 "Tl2686482": {
+"^ot:altLabel": "Deconica horizontalis",
 "^ot:originalLabel": "Deconica horizontalis 463"
 },
 "Tl2686483": {
-"^ot:originalLabel": "Psilocybe thaiduplicatocystidi"
+"^ot:originalLabel": "Psilocybe thaiduplicatocystidi",
+"^ot:ottId": 5306297,
+"^ot:ottTaxonName": "Psilocybe thaiduplicatocystidiata"
 },
 "Tl2686484": {
 "^ot:originalLabel": "Alnicola umbrina",
+"^ot:ottId": 76726,
+"^ot:ottTaxonName": "Alnicola umbrina",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 283262,
 "@tb:identifier.taxonVariant": 336418,
@@ -466,6 +652,8 @@
 },
 "Tl2686485": {
 "^ot:originalLabel": "Stropharia aeruginosa",
+"^ot:ottId": 1056566,
+"^ot:ottTaxonName": "Stropharia aeruginosa",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 28131,
 "@tb:identifier.taxonVariant": 65645,
@@ -474,8 +662,9 @@
 }
 },
 "Tl2686486": {
-"^ot:altLabel": "Psilocybe yungensis",
 "^ot:originalLabel": "Psilocybe yungensis 455",
+"^ot:ottId": 4103491,
+"^ot:ottTaxonName": "Psilocybe yungensis",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 628509,
 "@tb:identifier.taxonVariant": 842462,
@@ -489,8 +678,9 @@
 "^ot:originalLabel": "Psilocybe sp. 464"
 },
 "Tl2686489": {
-"^ot:altLabel": "Deconica montana",
 "^ot:originalLabel": "Deconica montana 370",
+"^ot:ottId": 194910,
+"^ot:ottTaxonName": "Psilocybe montana",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 619492,
 "@tb:identifier.taxonVariant": 829519,
@@ -498,8 +688,9 @@
 }
 },
 "Tl2686490": {
-"^ot:altLabel": "Psilocybe caerulescens",
 "^ot:originalLabel": "Psilocybe caerulescens 329",
+"^ot:ottId": 741914,
+"^ot:ottTaxonName": "Psilocybe caerulescens",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 619496,
 "@tb:identifier.taxonVariant": 829523,
@@ -507,8 +698,9 @@
 }
 },
 "Tl2686491": {
-"^ot:altLabel": "Psilocybe caerulipes",
 "^ot:originalLabel": "Psilocybe caerulipes 1609",
+"^ot:ottId": 61660,
+"^ot:ottTaxonName": "Psilocybe caerulipes",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 185203,
 "@tb:identifier.taxonVariant": 257748,
@@ -518,6 +710,8 @@
 },
 "Tl2686492": {
 "^ot:originalLabel": "Crepidotus mollis",
+"^ot:ottId": 1065617,
+"^ot:ottTaxonName": "Crepidotus mollis",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 7464,
 "@tb:identifier.taxonVariant": 18060,
@@ -526,8 +720,9 @@
 }
 },
 "Tl2686493": {
-"^ot:altLabel": "Psilocybe cyanescens",
 "^ot:originalLabel": "Psilocybe cyanescens 66",
+"^ot:ottId": 700857,
+"^ot:ottTaxonName": "Psilocybe cyanescens",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 24189,
 "@tb:identifier.taxonVariant": 56550,
@@ -537,6 +732,8 @@
 },
 "Tl2686494": {
 "^ot:originalLabel": "Galerina badipes",
+"^ot:ottId": 99773,
+"^ot:ottTaxonName": "Galerina badipes",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 11681,
 "@tb:identifier.taxonVariant": 27818,
@@ -545,7 +742,9 @@
 }
 },
 "Tl2686495": {
-"^ot:originalLabel": "Deconica neorhombispora"
+"^ot:originalLabel": "Deconica neorhombispora",
+"^ot:ottId": 3816976,
+"^ot:ottTaxonName": "Psilocybe neorhombispora"
 },
 "Tl2686496": {
 "^ot:originalLabel": "Deconica sp. 1613"
@@ -555,6 +754,8 @@
 },
 "Tl2686498": {
 "^ot:originalLabel": "Tubaria hiemalis",
+"^ot:ottId": 267012,
+"^ot:ottTaxonName": "Tubaria furfuracea",
 "^ot:taxonLink": {
 "@tb:identifier.taxon": 30044,
 "@tb:identifier.taxonVariant": 70200,
@@ -578,9 +779,20 @@
 "^skos:historyNote": "Mapped from TreeBASE schema using org.cipres.treebase.domain.nexus.nexml.NexmlTreeBlockWriter@c370e47 $Rev$",
 "treeById": {
 "Tr103255": {
-"@label": "con 50 majrule",
+"@label": "Fig. 5: Bayesian 50% majority-rule consensus tree (5.8S, nLSU, rpb1)",
 "@xsi:type": "nex:FloatTree",
+"^ot:branchLengthDescription": "",
+"^ot:branchLengthMode": "ot:substitutionCount",
+"^ot:curatedType": "Bayesian inference ",
+"^ot:inGroupClade": "Tn16124316",
+"^ot:nodeLabelMode": "",
+"^ot:nodeLabelTimeUnit": "",
+"^ot:outGroupEdge": "",
+"^ot:reasonsToExcludeFromSynthesis": [],
 "^ot:rootNodeId": "Tn16124265",
+"^ot:specifiedRoot": "Tn16124265",
+"^ot:tag": [],
+"^ot:unrootedTree": false,
 "^tb:kind.tree": "Species Tree",
 "^tb:ntax.tree": 66,
 "^tb:quality.tree": "Unrated",
